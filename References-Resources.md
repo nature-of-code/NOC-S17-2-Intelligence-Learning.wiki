@@ -1,3 +1,7 @@
+# Other comprehensive lists
+* [Coding Train Community References](https://github.com/CodingTrain/Machine-Learning)
+* [Awesome Machine Learning](https://github.com/josephmisiti/awesome-machine-learning)
+
 # Online courses
 * [Machine Learning for Artists](https://ml4a.github.io/), Gene Kogan
 * Kadenze: [Machine Learning for Musicians and Artists](https://www.kadenze.com/courses/machine-learning-for-musicians-and-artists/info), Rebecca Fiebrink
