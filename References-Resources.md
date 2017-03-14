@@ -9,4 +9,4 @@
 * [Grokking Deep Learning](http://amzn.to/2npApS5)
 
 # Projects
-* []()
+* [ALT-AI Exhibition](http://genekogan.com/alt-AI/#exhibition)
