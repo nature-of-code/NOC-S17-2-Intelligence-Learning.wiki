@@ -9,9 +9,22 @@ This course will focus on a small subset of topics in AI and machine learning wi
 Here is a randomized schedule of partners and presentations. You are welcome to switch dates / partners, just let me know.
 
 ## Week 2 (March 28/29) 
+* Tuesday
+  * Daniel, Lisa
+  * Luqian, Mithru
 
 ## Week 3 (April 4/5)
+* Tuesday
+  * Anne-Michelle, Yi
+  * Cris, Michael
+  * Peiyu, Yuchi
 
 ## Week 4 (April 11/12)
+* Tuesday
+  * Patrick, Shivanku
+  * Nanou, Hayley
 
 ## Week 5 (April 18/19)
+* Tuesday
+  * JiYoung, Xinyao
+  * Shelley, Yuli
