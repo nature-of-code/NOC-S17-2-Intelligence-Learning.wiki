@@ -12,19 +12,32 @@ Here is a randomized schedule of partners and presentations. You are welcome to 
 * Tuesday
   * Daniel, Lisa
   * Luqian, Mithru
+* Wednesday
+  * Ondina, Phil
+  * Miao, Siman
 
 ## Week 3 (April 4/5)
 * Tuesday
   * Anne-Michelle, Yi
   * Cris, Michael
   * Peiyu, Yuchi
+* Wednesday
+  * Laura, Sejo
+  * Wanghu, Dror
+  * Richard, Yueping
 
 ## Week 4 (April 11/12)
 * Tuesday
   * Patrick, Shivanku
   * Nanou, Hayley
+* Wednesday
+  * FY, Koji
+  * Yunho, Esther
 
 ## Week 5 (April 18/19)
 * Tuesday
   * JiYoung, Xinyao
   * Shelley, Yuli
+* Wednesday
+  * Stanlyn, Jade
+  * Zach, Jessica
