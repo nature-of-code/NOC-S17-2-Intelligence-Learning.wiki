@@ -1,6 +1,7 @@
 # Other comprehensive lists
 * [Coding Train Community References](https://github.com/CodingTrain/Machine-Learning)
 * [Awesome Machine Learning](https://github.com/josephmisiti/awesome-machine-learning)
+* [AI-Resources](https://github.com/memo/ai-resources)
 
 # Online courses
 * [Machine Learning for Artists](https://ml4a.github.io/), Gene Kogan
