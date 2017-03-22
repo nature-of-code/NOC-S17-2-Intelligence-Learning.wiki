@@ -32,12 +32,12 @@ Here is a randomized schedule of partners and presentations. You are welcome to 
   * Nanou, Hayley
 * Wednesday
   * FY, Koji
-  * Yunho, Esther
+  * Stanlyn, Jade
 
 ## Week 5 (April 18/19)
 * Tuesday
   * JiYoung, Xinyao
   * Shelley, Yuli
 * Wednesday
-  * Stanlyn, Jade
+  * Yunho, Esther
   * Zach, Jessica
