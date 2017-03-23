@@ -14,6 +14,9 @@
 * Depth First Search Maze Generation: [Part1](https://www.youtube.com/watch?v=HyK_Q5rrcr4&index=10&list=PLRqwX-V7Uu6ZiZxtDDRCi6uhfTH4FilpH), [Part2](https://www.youtube.com/watch?v=D8UgRyRnvXU&index=11&list=PLRqwX-V7Uu6ZiZxtDDRCi6uhfTH4FilpH), [Part3](https://www.youtube.com/watch?v=8Ju_uxJ9v44&index=12&list=PLRqwX-V7Uu6ZiZxtDDRCi6uhfTH4FilpH), [Part4](https://www.youtube.com/watch?v=_p5IH0L63wo&index=13&list=PLRqwX-V7Uu6ZiZxtDDRCi6uhfTH4FilpH)
 * A star pathfinding: [Part1](https://www.youtube.com/watch?v=aKYlikFAV4k) [Part2](https://www.youtube.com/watch?v=EaZxUCWAjb0) [Part3](https://www.youtube.com/watch?v=jwRT4PCT6RU)
 * Traveling Salesperson: [Part1](https://www.youtube.com/watch?v=BAejnwN4Ccw) [Part2](https://www.youtube.com/watch?v=goUlyp4rwiU) [Part3](https://www.youtube.com/watch?v=9Xy-LMAfglE)
+* Also of relevance to the above videos and examples:
+  * [What is "Prototype"?](https://www.youtube.com/watch?v=hS_WqkyUah8)
+  * [What is an "associative array"?](https://www.youtube.com/watch?v=_5jdE6RKxVk)
 
 ## Exercise Ideas / Suggestions
 The assignment is to put your own creative "spin" on one of the examples (or create your own new example). Here are some suggestions but by no means do you need to stick to them.
