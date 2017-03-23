@@ -22,7 +22,7 @@
 The assignment is to put your own creative "spin" on one of the examples (or create your own new example). Here are some suggestions but by no means do you need to stick to them.
 1. Add your own visual design ideas to the binary tree.
 2. Create an interactive version of the binary tree where users can add and delete nodes.
-3. Redesign the "Six Degrees of Kevin Bacon" example to use a larger dataset and/or your own dataset. Visualize the resulting path with a canvas.
+3. Redesign the [Six Degrees of Kevin Bacon](https://github.com/shiffman/NOC-S17-2-Intelligence-Learning/tree/master/week1-graphs/P2_six_degrees_kevin_bacon) example to use a larger dataset and/or your own dataset. Visualize the resulting path with a canvas.
 4. Make a web-based version of the [Animal Guessing Game](https://github.com/shiffman/NOC-S17-2-Intelligence-Learning/tree/master/week1-graphs/P1_animal_guess_game)
 5. Add [autonomous steering agents](http://natureofcode.com/book/chapter-6-autonomous-agents/) to the A star (or any other) pathfinding examples that appear to move through the space intelligently.
 6. In the A star example, each cell on the grid is either an "open spot" or a "wall." What happens if you think about the space more like a map with water, sand, roads, as well as possibly elevation?
