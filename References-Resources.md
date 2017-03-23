@@ -1,3 +1,6 @@
+# Projects
+* [ALT-AI Exhibition](http://genekogan.com/alt-AI/#exhibition)
+
 # Other comprehensive lists
 * [Coding Train Community References](https://github.com/CodingTrain/Machine-Learning)
 * [Awesome Machine Learning](https://github.com/josephmisiti/awesome-machine-learning)
@@ -12,6 +15,3 @@
 * [Make your own neural network](http://amzn.to/2nBcMoO)
 * [Grokking Algorithms](http://amzn.to/2n6ySTD)
 * [Grokking Deep Learning](http://amzn.to/2npApS5)
-
-# Projects
-* [ALT-AI Exhibition](http://genekogan.com/alt-AI/#exhibition)
