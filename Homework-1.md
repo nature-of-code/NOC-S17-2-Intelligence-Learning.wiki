@@ -1,0 +1,38 @@
+1. Sign up for the [class mailing list](https://groups.google.com/a/itp.nyu.edu/forum/#!forum/natureofcode). 
+2. If you would like to join the "coding train" slack group where I have a #machinelearning channel, let me know via e-mail. 
+3. Design a programming exercise for yourself (suggestions below) and post a link to documentation of your work below.
+4. Post any questions below.
+
+## Examples and notes
+* [Week 1 Note and links](https://github.com/shiffman/NOC-S17-2-Intelligence-Learning/blob/master/week1-graphs/README.md)
+* [Week 1 Code Examples](https://github.com/shiffman/NOC-S17-2-Intelligence-Learning/blob/master/week1-graphs/)
+
+## Relevant Video Tutorials
+* [Binary Search Tree 1](https://www.youtube.com/watch?v=ZNH0MuQ51m4), [Binary Search Tree 2](https://youtu.be/KFEvF_ymuzY)
+* Depth First Search Maze Generation: [Part1](https://www.youtube.com/watch?v=HyK_Q5rrcr4&index=10&list=PLRqwX-V7Uu6ZiZxtDDRCi6uhfTH4FilpH), [Part2](https://www.youtube.com/watch?v=D8UgRyRnvXU&index=11&list=PLRqwX-V7Uu6ZiZxtDDRCi6uhfTH4FilpH), [Part3](https://www.youtube.com/watch?v=8Ju_uxJ9v44&index=12&list=PLRqwX-V7Uu6ZiZxtDDRCi6uhfTH4FilpH), [Part4](https://www.youtube.com/watch?v=_p5IH0L63wo&index=13&list=PLRqwX-V7Uu6ZiZxtDDRCi6uhfTH4FilpH)
+* A star pathfinding: [Part1](https://www.youtube.com/watch?v=aKYlikFAV4k) [Part2](https://www.youtube.com/watch?v=EaZxUCWAjb0) [Part3](https://www.youtube.com/watch?v=jwRT4PCT6RU)
+* Traveling Salesperson: [Part1](https://www.youtube.com/watch?v=BAejnwN4Ccw) [Part2](https://www.youtube.com/watch?v=goUlyp4rwiU) [Part3](https://www.youtube.com/watch?v=9Xy-LMAfglE)
+
+## Exercise Ideas / Suggestions
+The assignment is to put your own creative "spin" on one of the examples (or create your own new example). Here are some suggestions but by no means do you need to stick to them.
+1. Add your own visual design ideas to the binary tree.
+2. Create an interactive version of the binary tree where users can add and delete nodes.
+3. Redesign the "Six Degrees of Kevin Bacon" example to use a larger dataset and/or your own dataset. Visualize the resulting path with a canvas.
+4. Make a web-based version of the [Animal Guessing Game](https://github.com/shiffman/NOC-S17-2-Intelligence-Learning/tree/master/week1-graphs/P1_animal_guess_game)
+5. Add [autonomous steering agents](http://natureofcode.com/book/chapter-6-autonomous-agents/) to the A star (or any other) pathfinding examples that appear to move through the space intelligently.
+6. In the A star example, each cell on the grid is either an "open spot" or a "wall." What happens if you think about the space more like a map with water, sand, roads, as well as possibly elevation?
+7. Try to develop an approximate solution to the Traveling Salesperson Problem. An example of this is a "Greedy" algorithm. 1) Start with a random node. 2) Pick the node closest to that node. Repeat step 2 until done! How well does this work?
+8. Investigate a search algorithm we didn't cover in class. For example, [Dijkstra's algorithm](https://en.wikipedia.org/wiki/Dijkstra's_algorithm).
+
+### Directions
+   * Document your work on the web and link to it below.  
+   * Add any questions below:
+
+### Questions
+* your question here -name
+
+### Post your work - Wednesday Section!
+* Name - [assignment](url) - any notes
+
+### Post your work - Tuesday Section!
+* Name - [assignment](url) - any notes
