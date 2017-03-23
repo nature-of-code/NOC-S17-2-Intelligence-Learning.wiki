@@ -8,6 +8,7 @@
 * [Week 1 Code Examples](https://github.com/shiffman/NOC-S17-2-Intelligence-Learning/blob/master/week1-graphs/)
 
 ## Relevant Video Tutorials
+(These are video tutorials that I've made about the week 1 examples, there are more video tutorials references on the week 1 notes page.)
 * [Binary Search Tree 1](https://www.youtube.com/watch?v=ZNH0MuQ51m4), [Binary Search Tree 2](https://youtu.be/KFEvF_ymuzY)
 * Depth First Search Maze Generation: [Part1](https://www.youtube.com/watch?v=HyK_Q5rrcr4&index=10&list=PLRqwX-V7Uu6ZiZxtDDRCi6uhfTH4FilpH), [Part2](https://www.youtube.com/watch?v=D8UgRyRnvXU&index=11&list=PLRqwX-V7Uu6ZiZxtDDRCi6uhfTH4FilpH), [Part3](https://www.youtube.com/watch?v=8Ju_uxJ9v44&index=12&list=PLRqwX-V7Uu6ZiZxtDDRCi6uhfTH4FilpH), [Part4](https://www.youtube.com/watch?v=_p5IH0L63wo&index=13&list=PLRqwX-V7Uu6ZiZxtDDRCi6uhfTH4FilpH)
 * A star pathfinding: [Part1](https://www.youtube.com/watch?v=aKYlikFAV4k) [Part2](https://www.youtube.com/watch?v=EaZxUCWAjb0) [Part3](https://www.youtube.com/watch?v=jwRT4PCT6RU)
