@@ -9,7 +9,7 @@
 * [TerraPattern](http://www.terrapattern.com/) by [Golan Levin and collaborators](http://www.terrapattern.com/team)
 * [Browser Self-Driving Car](http://janhuenermann.com/projects/learning-to-drive),[Learning to Drive Blog Post](http://lab.janhuenermann.de/article/learning-to-drive)
 * [The Infinite Drum Machine](https://aiexperiments.withgoogle.com/drum-machine/view/)
-
+* [RNN for generating Baroque Music](https://www.youtube.com/watch?v=SacogDL_4JU)
 
 # Other comprehensive lists
 * [Coding Train Community References](https://github.com/CodingTrain/Machine-Learning)
