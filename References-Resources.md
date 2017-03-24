@@ -9,7 +9,6 @@
 * [TerraPattern](http://www.terrapattern.com/) by [Golan Levin and collaborators](http://www.terrapattern.com/team)
 * [Browser Self-Driving Car](http://janhuenermann.com/projects/learning-to-drive),[Learning to Drive Blog Post](http://lab.janhuenermann.de/article/learning-to-drive)
 * [The Infinite Drum Machine](https://aiexperiments.withgoogle.com/drum-machine/view/)
-* [ALT-AI exhibition](http://genekogan.com/alt-AI/#exhibition)
 
 
 # Other comprehensive lists
