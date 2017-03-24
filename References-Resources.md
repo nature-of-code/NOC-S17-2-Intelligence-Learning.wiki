@@ -1,6 +1,6 @@
 # Projects for Inspiration
 * [Writing with the Machine](https://www.robinsloan.com/notes/writing-with-the-machine/)
-* [ALT-AI Exhibition](http://genekogan.com/alt-AI/#exhibition)
+* [ALT-AI Exhibition](http://genekogan.com/alt-AI/#exhibition), [talks and highlight videos](http://genekogan.com/alt-AI/#watch)
 * [Visualizing Neural Networks in Virtual Space](https://medium.com/dbrs-innovation-labs/visualizing-neural-networks-in-virtual-space-7e3f62f7177#.5y96q3g6g) by Cassie Tarakajian
 * [Artificial Intelligence in Google's Dinosaur](https://www.youtube.com/watch?v=P7XHzqZjXQs)
 * [Transpose](http://www.hannahishere.com/project/songemotion-visualization/) by Hannah Davis
