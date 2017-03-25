@@ -10,6 +10,9 @@
 * [Browser Self-Driving Car](http://janhuenermann.com/projects/learning-to-drive),[Learning to Drive Blog Post](http://lab.janhuenermann.de/article/learning-to-drive)
 * [The Infinite Drum Machine](https://aiexperiments.withgoogle.com/drum-machine/view/)
 * [RNN for generating Baroque Music](https://www.youtube.com/watch?v=SacogDL_4JU)
+* [WaveNet: A Generative Model for Raw Audio](https://deepmind.com/blog/wavenet-generative-model-raw-audio/)
+* [Automatic Colorization](http://tinyclouds.org/colorize/)
+* [Why is a Raven Like a Writing Desk?](https://vimeo.com/139123754)
 
 # Other comprehensive lists
 * [Coding Train Community References](https://github.com/CodingTrain/Machine-Learning)
