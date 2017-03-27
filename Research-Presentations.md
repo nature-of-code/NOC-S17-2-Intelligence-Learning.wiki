@@ -8,6 +8,8 @@ This course will focus on a small subset of topics in AI and machine learning wi
 
 Here is a randomized schedule of partners and presentations. You are welcome to switch dates / partners, just let me know.
 
+Please link to documentation of your presentation below.
+
 ## Week 2 (March 28/29) 
 * Tuesday
   * Daniel, Lisa
