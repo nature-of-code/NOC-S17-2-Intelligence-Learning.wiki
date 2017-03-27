@@ -42,5 +42,6 @@ The assignment is to put your own creative "spin" on one of the examples (or cre
 
 ### Post your work - Tuesday Section!
 * Cristóbal Valenzuela - [BFS with Wikipedia articles and words/terms](https://github.com/cvalenzuela/NOC_Intelligence-Learning/tree/master/assignment1)
+* Yuli - [AStar in 3D using webgl in threejs](https://github.com/yulicai/NOC_Intelligence-Learning/tree/master/AStar_3D_webgl)
 * Name - [assignment](url) - any notes
 
