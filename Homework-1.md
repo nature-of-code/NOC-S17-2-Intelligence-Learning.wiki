@@ -37,7 +37,7 @@ The assignment is to put your own creative "spin" on one of the examples (or cre
 * your question here -name
 
 ### Post your work - Wednesday Section!
-* Sejo Vega-Cebrián - [TSP Dances](http://escenaconsejo.org/en/blog/itp-blog/spring-2017/the-nature-of-code-intelligence-and-learning/english-tsp-dances-exercise-1/) - _post in progress_
+* Sejo Vega-Cebrián - [TSP Dances](http://escenaconsejo.org/en/blog/itp-blog/spring-2017/the-nature-of-code-intelligence-and-learning/english-tsp-dances-exercise-1/)
 * Name - [assignment](url) - any notes
 
 ### Post your work - Tuesday Section!
