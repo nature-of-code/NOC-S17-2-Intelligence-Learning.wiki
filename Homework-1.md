@@ -50,7 +50,7 @@ The assignment is to put your own creative "spin" on one of the examples (or cre
 * Michael -
 * Mithru -
 * Nanou -
-* Patrick - [code](https://github.com/letspresto/animalgame)
+* Patrick - [code](https://github.com/letspresto/animalgame) - Unfinished twitterbot version of the animal guessing game you can interact via DM 
 * Peiyu -
 * Shivanku -
 * Yao -
