@@ -6,3 +6,5 @@
 # Other
 * [Related Projects and Resources](https://github.com/shiffman/NOC-S17-2-Intelligence-Learning/wiki/References-Resources)
 
+# Glossaries
+* [Statistics and machine learning glossary](https://github.com/shiffman/NOC-S17-2-Intelligence-Learning/wiki/Glossary:-Statistics-and-ML)
