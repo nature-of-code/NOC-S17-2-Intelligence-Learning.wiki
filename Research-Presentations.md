@@ -20,7 +20,7 @@ Please link to documentation of your presentation below.
 
 ## Week 3 (April 4/5)
 * Tuesday
-  * Anne-Michelle, Yi
+  * Anne-Michelle, Ada
   * Cris, Michael
   * Peiyu, Yuchi
 * Wednesday
