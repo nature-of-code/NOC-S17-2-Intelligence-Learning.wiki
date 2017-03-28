@@ -68,7 +68,7 @@ The assignment is to put your own creative "spin" on one of the examples (or cre
 * Jessica -
 * Phil - [Pathfinding on city street maps](http://philguo.com/blog/2017/path-finding-on-city-street-maps/)
 * Jade -
-* Koji -
+* Koji - [Breadth-first search](https://github.com/sleepy-maker/algorithms)
 * Laura -
 * Miao -
 * Ondina -
