@@ -50,7 +50,7 @@ The assignment is to put your own creative "spin" on one of the examples (or cre
 * Michael -
 * Mithru -
 * Nanou -
-* Patrick - (https://github.com/letspresto/animalgame)
+* Patrick - [code](https://github.com/letspresto/animalgame)
 * Peiyu -
 * Shivanku -
 * Yao -
