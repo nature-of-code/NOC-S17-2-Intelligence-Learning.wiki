@@ -42,7 +42,7 @@ The assignment is to put your own creative "spin" on one of the examples (or cre
 * Cristóbal Valenzuela - [BFS with Wikipedia articles and words/terms](https://github.com/cvalenzuela/NOC_Intelligence-Learning/tree/master/assignment1)
 * Yuli - [AStar in 3D using webgl in threejs](https://github.com/yulicai/NOC_Intelligence-Learning/tree/master/AStar_3D_webgl)
 * Anne-Michelle -
-* Hayley -
+* Hayley -[Blog](http://www.hhayley.com/2017/03/28/noc-binary-tree-bokeh-image-translator/) [Bokeh light translator](http://alpha.editor.p5js.org/Hayley.H/sketches/rJMTN0whx)
 * Jesal -
 * Ji Young -
 * Lisa - [Binary Tree in Three.js](http://lmj.io/binary-search-tree/)
