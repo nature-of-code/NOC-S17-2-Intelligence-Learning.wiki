@@ -14,6 +14,7 @@
 * [WaveNet: A Generative Model for Raw Audio](https://deepmind.com/blog/wavenet-generative-model-raw-audio/)
 * [Automatic Colorization](http://tinyclouds.org/colorize/)
 * [Why is a Raven Like a Writing Desk?](https://vimeo.com/139123754)
+* [Using Artificial Intelligence to Write Self-Modifying/Improving Programs](http://www.primaryobjects.com/2013/01/27/using-artificial-intelligence-to-write-self-modifying-improving-programs/)
 
 # Other comprehensive lists
 * [Coding Train Community References](https://github.com/CodingTrain/Machine-Learning)
