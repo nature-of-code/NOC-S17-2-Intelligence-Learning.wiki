@@ -36,12 +36,46 @@ The assignment is to put your own creative "spin" on one of the examples (or cre
 ### Questions
 * your question here -name
 
-### Post your work - Wednesday Section!
-* Sejo Vega-Cebrián - [TSP Dances](http://escenaconsejo.org/en/blog/itp-blog/spring-2017/the-nature-of-code-intelligence-and-learning/english-tsp-dances-exercise-1/)
-* Name - [assignment](url) - any notes
-
 ### Post your work - Tuesday Section!
+* Name - [assignment](url) - any notes
 * Cristóbal Valenzuela - [BFS with Wikipedia articles and words/terms](https://github.com/cvalenzuela/NOC_Intelligence-Learning/tree/master/assignment1)
 * Yuli - [AStar in 3D using webgl in threejs](https://github.com/yulicai/NOC_Intelligence-Learning/tree/master/AStar_3D_webgl)
+* Anne-Michelle -
+* Daniel -
+* Hayley -
+* Jesal -
+* Ji Young -
+* Lisa -
+* Lucy -
+* Michael -
+* Mithru -
+* Nanou -
+* Patrick -
+* Peiyu -
+* Shivanku -
+* Yao -
+* Shelley -
+* Ada -
+* Yuchi -
+
+### Post your work - Wednesday Section!
 * Name - [assignment](url) - any notes
+* Sejo Vega-Cebrián - [TSP Dances](http://escenaconsejo.org/en/blog/itp-blog/spring-2017/the-nature-of-code-intelligence-and-learning/english-tsp-dances-exercise-1/)
+* Dror -
+* Esther -
+* FY -
+* Jessica -
+* Phil -
+* Jade -
+* Koji -
+* Laura -
+* Miao -
+* Ondina -
+* Richard -
+* Siman - 
+* Wangshu -
+* Stanlyn -
+* Yueping -
+* Yun -
+* Zach -
 
