@@ -55,7 +55,7 @@ The assignment is to put your own creative "spin" on one of the examples (or cre
 * Shivanku -
 * Yao -
 * Shelley -
-* Ada -
+* Ada - [An Actual Tree](https://adazhaoblog.wordpress.com/2017/03/27/binary-tree/)
 * Yuchi -
 
 ### Post your work - Wednesday Section!
