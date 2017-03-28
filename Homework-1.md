@@ -44,7 +44,7 @@ The assignment is to put your own creative "spin" on one of the examples (or cre
 * Hayley -
 * Jesal -
 * Ji Young -
-* Lisa -
+* Lisa - [Binary Tree in Three.js](http://lmj.io/binary-search-tree/)
 * Lucy -
 * Michael -
 * Mithru -
