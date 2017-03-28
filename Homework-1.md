@@ -54,7 +54,7 @@ The assignment is to put your own creative "spin" on one of the examples (or cre
 * Peiyu -
 * Shivanku -
 * Yao -
-* Shelley -
+* Shelley - [blog post](http://www.shelleyhu.com/2017/03/28/binary-tree-in-colors/) and [code](https://github.com/shelleyhu123/Binary-Tree-in-Colors)
 * Ada - [An Actual Tree](https://adazhaoblog.wordpress.com/2017/03/27/binary-tree/)
 * Yuchi -
 
