@@ -63,7 +63,7 @@ The assignment is to put your own creative "spin" on one of the examples (or cre
 * Sejo Vega-Cebrián - [TSP Dances](http://escenaconsejo.org/en/blog/itp-blog/spring-2017/the-nature-of-code-intelligence-and-learning/english-tsp-dances-exercise-1/)
 * Daniel -
 * Dror -
-* Esther -
+* Esther - [Sorting pixels in binary tree](https://github.com/estherhersh/Nature-of-Code--Intelligence-and-Learning/tree/master/01_binary_tree_viz)
 * FY -
 * Jessica -
 * Phil - [Pathfinding on city street maps](http://philguo.com/blog/2017/path-finding-on-city-street-maps/)
