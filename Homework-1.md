@@ -47,7 +47,7 @@ The assignment is to put your own creative "spin" on one of the examples (or cre
 * Ji Young -
 * Lisa - [Binary Tree in Three.js](http://lmj.io/binary-search-tree/)
 * Lucy -
-* Michael -
+* Michael - - AStar (2D) (Processing) (link coming asap ... 😨)
 * Mithru -
 * Nanou -
 * Patrick - [code](https://github.com/letspresto/animalgame) - Unfinished twitterbot version of the animal guessing game you can interact via DM 
@@ -79,4 +79,3 @@ The assignment is to put your own creative "spin" on one of the examples (or cre
 * Yueping -
 * Yun -
 * Zach -
-
