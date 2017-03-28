@@ -35,6 +35,7 @@ The assignment is to put your own creative "spin" on one of the examples (or cre
 
 ### Questions
 * your question here -name
+* How do you better / more evenly distribute the binary tree? -Lisa
 
 ### Post your work - Tuesday Section!
 * Name - [assignment](url) - any notes
