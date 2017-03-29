@@ -77,5 +77,5 @@ The assignment is to put your own creative "spin" on one of the examples (or cre
 * Wangshu - [Lighting the way](http://www.sunwangshu.com/2017/03/29/highlighting-the-way/)
 * Stanlyn -
 * Yueping -
-* Yun -
+* Yun - [Bean Machine](https://alpha.editor.p5js.org/yunchoi/sketches/rk-vK1K2g)
 * Zach -
