@@ -74,7 +74,7 @@ The assignment is to put your own creative "spin" on one of the examples (or cre
 * Ondina -[Maze 1](http://ondinafrate.com/noc/NOC_maze_1/) [Maze 2](http://ondinafrate.com/noc/NOC_maze_2/) [Maze 3](http://ondinafrate.com/noc/NOC_maze_3/)
 * Richard - [almost NOC](http://www.richardlaphamblog.com/2017/03/29/almost-nature-of-code/)
 * Siman - 
-* Wangshu -
+* Wangshu - [Hightlight](http://www.sunwangshu.com/2017/03/29/highlighting-the-way/)
 * Stanlyn -
 * Yueping -
 * Yun -
