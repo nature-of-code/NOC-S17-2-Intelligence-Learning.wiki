@@ -71,7 +71,7 @@ The assignment is to put your own creative "spin" on one of the examples (or cre
 * Koji - [Breadth-first search](https://github.com/sleepy-maker/algorithms)
 * Laura -
 * Miao -
-* Ondina -[Maze 1](http://ondinafrate.com/noc/NOC_maze_1/) [Maze 2] (http://ondinafrate.com/noc/NOC_maze_2/) [Maze 3](http://ondinafrate.com/noc/NOC_maze_3/)
+* Ondina -[Maze 1](http://ondinafrate.com/noc/NOC_maze_1/) [Maze 2](http://ondinafrate.com/noc/NOC_maze_2/) [Maze 3](http://ondinafrate.com/noc/NOC_maze_3/)
 * Richard -
 * Siman - 
 * Wangshu -
