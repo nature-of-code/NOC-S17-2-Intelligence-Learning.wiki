@@ -66,7 +66,7 @@ The assignment is to put your own creative "spin" on one of the examples (or cre
 * Esther - [Sorting pixels in binary tree](https://github.com/estherhersh/Nature-of-Code--Intelligence-and-Learning/tree/master/01_binary_tree_viz)
 * FY - [Useless Visualization for Binary Search Tree](http://itpzhufy.com/BinarySearchTree/)
 * Jessica - [Vending Machine Snack Decider](https://github.com/jessipedia/snack_decider) 
-* Phil - [Pathfinding on city street maps](http://philguo.com/blog/2017/path-finding-on-city-street-maps/)
+* Phil - [Pathfinding on city street maps](http://philguo.com/blog/2017/path-finding-on-city-street-maps/) [Executable download](https://drive.google.com/file/d/0BzZkI3PxnXtLV0o1cWVUb0xXTE0/view?usp=sharing)
 * Jade -
 * Koji - [Breadth-first search](https://github.com/sleepy-maker/algorithms)
 * Laura -
