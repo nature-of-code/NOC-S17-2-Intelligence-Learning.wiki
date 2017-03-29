@@ -44,7 +44,7 @@ The assignment is to put your own creative "spin" on one of the examples (or cre
 * Anne-Michelle -
 * Hayley -[Blog](http://www.hhayley.com/2017/03/28/noc-binary-tree-bokeh-image-translator/) [Bokeh light translator](http://alpha.editor.p5js.org/Hayley.H/sketches/rJMTN0whx)
 * Jesal -
-* Ji Young -
+* Ji Young - [Six degrees of Ji Young](http://www.jiyoungchun.com/2017/03/29/six-degrees-of-ji-young/)
 * Lisa - [Binary Tree in Three.js](http://lmj.io/binary-search-tree/)
 * Lucy -
 * Michael - - AStar (2D) (Processing) (link coming asap ... 😨)
