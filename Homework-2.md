@@ -1,9 +1,3 @@
-1. Sign up for the [class mailing list](https://groups.google.com/a/itp.nyu.edu/forum/#!forum/natureofcode). 
-2. If you would like to join the "coding train" slack group where I have a #machinelearning channel, let me know via e-mail. 
-3. Design a programming exercise for yourself (suggestions below) and post a link to documentation of your work below.
-4. Add an AI/ML project that inspires you to the [Project References wiki](https://github.com/shiffman/NOC-S17-2-Intelligence-Learning/wiki/References-Resources)
-4. Post any questions below.
-
 ## Examples and notes
 * [Nature of Code Chapter 9 on Genetic Algorithms](http://natureofcode.com/book/chapter-9-the-evolution-of-code/)
 * [Nature of Code Chapter 9 p5.js examples](https://github.com/shiffman/The-Nature-of-Code-Examples-p5.js/tree/master/chp09_ga)
