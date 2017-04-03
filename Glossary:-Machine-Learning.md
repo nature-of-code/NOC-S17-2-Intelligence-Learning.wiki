@@ -6,8 +6,11 @@ The accessible sample is our data set, which consists of a number of _data point
 ## Features
 A feature is an attribute that is used in the machine learning analysis of the problem. This could be the raw features, but may also be quantities extracted by some kind of pre-processing of the data. Extracting appropriate features is known as _feature engineering_. Feature engineering traditionally requires some kind of _domain knowledge_. One of the strengths of deep learning is, that it essentially does the feature engineering for you: The model itself learns appropriate features from the raw data.
 
-## Models and algorithms
-A _mathematical model_ is an abstraction trying to describe some part of reality. Reality is complex, so a model will never be able to completely mimic real phenomena. But we should pick a model that catches the broad strokes of behaviour. Keep in mind the famous words of the great statistician George Box: "All models are wrong, but some are useful". A _machine learning algorithm_ is a "recipe" that uses the data to make a model of a given type. A model is usually described by a number of _parameters_. For instance, a linear model y=ax+b has the slope a and the intercept b as parameters. The algorithm seeks out values of the parameters that are the best in some sense.
+## Models
+A _mathematical model_ is an abstraction trying to describe some part of reality. Reality is complex, so a model will never be able to completely mimic real phenomena. But we should pick a model that catches the broad strokes of behaviour. Keep in mind the famous words of the great statistician George Box: "All models are wrong, but some are useful".
+
+## Algorithms
+A _machine learning algorithm_ is a "recipe" that uses the data to make a model of a given type. A model is usually described by a number of _parameters_. For instance, a linear model y=ax+b has the slope a and the intercept b as parameters. The algorithm seeks out values of the parameters that are the best in some sense.
 
 ## Supervised learning
 Supervised learning is a class of algorithms, where we already know the attribute we wish to predict for the sample data set. For instance, we may have a large number of pictures of cats and dogs, where the animal in each photo as already been identified. Such an attribute is known as a _label_.
