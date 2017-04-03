@@ -1,10 +1,4 @@
-# Statistics and Machine Learning glossary
-
-## Population
-The entire group which we want to study. Usually, we do not have access to the data for the entirety of this group.
-
-## Sample
-A subset of the population. If the sample is _representative_, we can use it to make _inferences_ about the population. A lot of classical statistics deals with this subject. There's various strategies to make a sample representative, the simplest of which is drawing it completely at random from the population. If the sample is not representative, we speak of sample _bias_. The rare case where the sample is actually the entire population is called a _census_.
+# Machine Learning glossary
 
 ## The data set
 The accessible sample is our data set, which consists of a number of _data points_. Each data point will contain information expressed through a number of attributes. Each attribute has a _data type_. The most common data types are numbers (_numerical data_) and text strings (_nominal data_). A subset of nominal data is _categorical_, i.e. from a finite set of options, such as "yes/no", month, etc. Categorical data are sometimes known as _factors_.
