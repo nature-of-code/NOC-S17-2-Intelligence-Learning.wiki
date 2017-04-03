@@ -56,7 +56,7 @@ The assignment is to put your own creative "spin" on one of the examples (or cre
 * Hayley -
 * Jesal -
 * Ji Young - 
-* Lisa - 
+* Lisa - [World Leader Evolutionary Ecosystem - P5](http://lmj.io/projects/noc/worldleaders/), [Documentation](http://lmj.io/world-leader-evo-ecosystem/)
 * Lucy -
 * Michael - 
 * Mithru - [Noise to Mario](https://github.com/mithru/NOC-IntelligenceLearning-Exercises/tree/master/GA_Image) - Genetic Algorithms exercise to evolve random 16x16 pixels into an image.
