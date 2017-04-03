@@ -39,7 +39,7 @@ Often covariance itself is not as interesting as the _correlation_, which can be
 
 This quantity is sometimes known as the _Pearson's correlation coefficient_. With this definition, the correlation is always between -1 and 1. Positive (negative) values means that increasing one variable generally increases (decreases) the other. The closer the absolute value is to zero, the more pronounced the tendency is. The picture below graphs different datasets and associated correlation values.
 
-![Source: Wikipedia](https://upload.wikimedia.org/wikipedia/commons/d/d4/Correlation_examples2.svg)
+![Source: Wikipedia](https://i.stack.imgur.com/AcC3d.png)
 
 A few words of caution are in order here!
 
