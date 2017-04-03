@@ -59,7 +59,7 @@ The assignment is to put your own creative "spin" on one of the examples (or cre
 * Lisa - 
 * Lucy -
 * Michael - 
-* Mithru - [Noise to Mario](https://github.com/mithru/NOC-IntelligenceLearning-Exercises/tree/master/GA_Image) 
+* Mithru - [Noise to Mario](https://github.com/mithru/NOC-IntelligenceLearning-Exercises/tree/master/GA_Image) - Genetic Algorithms exercise to evolve random 16x16 pixels into an image.
 * Nanou -
 * Patrick - 
 * Peiyu -
