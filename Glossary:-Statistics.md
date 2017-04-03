@@ -21,7 +21,7 @@ The _variance_ is a measure or _spread_ in the data. It is found by averaging ov
 Note that the "averaging over" is not technically true, as there's n-1 in the denominator rather than n. The reason for this is essentially that we cannot estimate spread in data from one data point alone, so we need at least two points not to "get infinity" by dividing by zero.
 
 ## Standard deviation
-Variance measures spread, but has the advantage of having the units of x squared. This makes interpretation harder. For instance, measuring the heights of a group of people and having the measure of spread be an area (length squared) seems unintuitive. So often, the _standard deviation_ - which is just the square root of the variance - is used instead:
+Variance measures spread, but has the disadvantage of having the units of x squared. This makes interpretation harder. For instance, measuring the heights of a group of people and having the measure of spread be an area (length squared) seems unintuitive. So often, the _standard deviation_ - which is just the square root of the variance - is used instead:
 
 ![](http://chart.apis.google.com/chart?cht=tx&chl=\sigma_x=\sqrt{\textrm{var}(x)}=\sqrt{\frac{1}{n-1}\sum_{i=1}^n(x_i-\bar{x})^2})
 
