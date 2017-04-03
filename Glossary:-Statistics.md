@@ -37,7 +37,7 @@ Often covariance itself is not as interesting as the _correlation_, which can be
 
 ![](http://chart.apis.google.com/chart?cht=tx&chl=r_{xy}=\textrm{cor}(x,y)=\frac{\textrm{cov}(x,y)}{\sigma_x\sigma_y})
 
-This quantity is sometimes known as the _Pearson's correlation coefficient_. With this definition, the correlation is always between -1 and 1. Positive (negative) values means that increasing one variable generally increases (decreases) the other. The closer the absolute value is to zero, the more pronounced the tendency is. The picture below graphs different datasets and associated correlation values.
+This quantity is sometimes known as the _Pearson's correlation coefficient_. With this definition, the correlation is always between -1 and 1. Positive (negative) values means that increasing one variable generally increases (decreases) the other. The closer the absolute value is to one, the more pronounced the tendency is. The picture below graphs different datasets and associated correlation values.
 
 ![Source: Wikipedia](https://i.stack.imgur.com/AcC3d.png)
 
