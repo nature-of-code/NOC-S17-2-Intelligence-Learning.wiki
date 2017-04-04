@@ -26,27 +26,6 @@ The assignment is to put your own creative "spin" on one of the examples (or cre
 ### Questions
 * your question here -name
 
-### Post your work - Tuesday Section!
-* Name - [assignment](url) - any notes
-* Mithru - [Noise to Mario](https://github.com/mithru/NOC-IntelligenceLearning-Exercises/tree/master/GA_Image) - Genetic Algorithms exercise to evolve random 16x16 pixels into an image.
-* Ada - [Pixels](https://adazhaoblog.wordpress.com/2017/04/04/genetic-algorithm-on-image/)
-* Cris - [Evolving Shakespeare with pixels](https://github.com/cvalenzuela/NOC_Intelligence-Learning/tree/master/assignment2)
-* Yuli - 
-* Anne-Michelle -
-* Hayley - Interactive Selection - Plant version (I will Upload it soon!)
-* Jesal -
-* Ji Young - 
-* Lisa - [World Leader Evolutionary Ecosystem - P5](http://lmj.io/projects/noc/worldleaders/), [Documentation](http://lmj.io/world-leader-evo-ecosystem/)
-* Lucy -
-* Michael - 
-* Nanou -
-* Patrick - 
-* Peiyu -
-* Shivanku -
-* Yao -
-* Shelley - 
-* Yuchi -
-
 ### Post your work - Wednesday Section!
 * Name - [assignment](url) - any notes
 * Sejo -
@@ -68,3 +47,24 @@ The assignment is to put your own creative "spin" on one of the examples (or cre
 * Yueping -
 * Yun -
 * Zach -
+
+### Post your work - Tuesday Section!
+* Name - [assignment](url) - any notes
+* Mithru - [Noise to Mario](https://github.com/mithru/NOC-IntelligenceLearning-Exercises/tree/master/GA_Image) - Genetic Algorithms exercise to evolve random 16x16 pixels into an image.
+* Ada - [Pixels](https://adazhaoblog.wordpress.com/2017/04/04/genetic-algorithm-on-image/)
+* Cris - [Evolving Shakespeare with pixels](https://github.com/cvalenzuela/NOC_Intelligence-Learning/tree/master/assignment2)
+* Yuli - 
+* Anne-Michelle -
+* Hayley - Interactive Selection - Plant version (I will Upload it soon!)
+* Jesal -
+* Ji Young - 
+* Lisa - [World Leader Evolutionary Ecosystem - P5](http://lmj.io/projects/noc/worldleaders/), [Documentation](http://lmj.io/world-leader-evo-ecosystem/)
+* Lucy -
+* Michael - 
+* Nanou -
+* Patrick - 
+* Peiyu -
+* Shivanku -
+* Yao -
+* Shelley - 
+* Yuchi -
