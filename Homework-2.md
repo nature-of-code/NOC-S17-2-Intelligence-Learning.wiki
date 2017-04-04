@@ -31,7 +31,7 @@ The assignment is to put your own creative "spin" on one of the examples (or cre
 * Cris - [Evolving Shakespeare with pixels](https://github.com/cvalenzuela/NOC_Intelligence-Learning/tree/master/assignment2)
 * Yuli - 
 * Anne-Michelle -
-* Hayley -
+* Hayley - Interactive Selection - Plant version (I will Upload it soon!)
 * Jesal -
 * Ji Young - 
 * Lisa - [World Leader Evolutionary Ecosystem - P5](http://lmj.io/projects/noc/worldleaders/), [Documentation](http://lmj.io/world-leader-evo-ecosystem/)
