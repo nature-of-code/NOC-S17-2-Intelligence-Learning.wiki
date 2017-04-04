@@ -44,7 +44,7 @@ The assignment is to put your own creative "spin" on one of the examples (or cre
 * Shivanku -
 * Yao -
 * Shelley - 
-* Ada -
+* Ada - [Pixels](https://adazhaoblog.wordpress.com/2017/04/04/genetic-algorithm-on-image/)
 * Yuchi -
 
 ### Post your work - Wednesday Section!
