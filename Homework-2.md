@@ -28,7 +28,7 @@ The assignment is to put your own creative "spin" on one of the examples (or cre
 
 ### Post your work - Tuesday Section!
 * Name - [assignment](url) - any notes
-* Cristóbal -
+* Cris - [Evolving Shakespeare with pixels](https://github.com/cvalenzuela/NOC_Intelligence-Learning/tree/master/assignment2)
 * Yuli - 
 * Anne-Michelle -
 * Hayley -
