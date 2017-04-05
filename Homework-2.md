@@ -36,7 +36,7 @@ The assignment is to put your own creative "spin" on one of the examples (or cre
 * Jessica - [Book Cover Generator](http://itp.jscottdutcher.com/02_interactive/)
 * Phil - 
 * Jade -
-* Koji - 
+* Koji - [GA with Pixel](https://github.com/sleepy-maker/algorithms/tree/master/GeneticArt) still not working...
 * Laura -
 * Miao - [Ecomoji](http://alpha.editor.p5js.org/full/ByPTK8GTg)
 * Ondina - [Thesis Drawings Generator](http://www.itpblog.ondinafrate.com/2017/04/04/genetic-algorithms-using-my-thesis-drawings/)
