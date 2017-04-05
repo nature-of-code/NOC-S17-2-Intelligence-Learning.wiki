@@ -33,7 +33,7 @@ The assignment is to put your own creative "spin" on one of the examples (or cre
 * Dror - [genetic emojis](https://dodiku.github.io/i_love_genetic_algorithms/) - [GitHub repo](https://github.com/dodiku/i_love_genetic_algorithms)
 * Esther - 
 * FY - 
-* Jessica - 
+* Jessica - [Book Cover Generator](http://itp.jscottdutcher.com/02_interactive/)
 * Phil - 
 * Jade -
 * Koji - 
