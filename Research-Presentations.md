@@ -24,7 +24,7 @@ Please link to documentation of your presentation below.
   * Cris, Michael
   * Peiyu, Yuchi
 * Wednesday
-  * Laura, Sejo
+  * Laura, Sejo [Facial Recognition](https://docs.google.com/a/nyu.edu/presentation/d/1RY6acJMQdEprlu1g2rZlkjtWOPcKQO-dV7z-gIDfRzE/edit?usp=sharing)
   * Wanghu, Dror
   * Richard, Yueping
 
