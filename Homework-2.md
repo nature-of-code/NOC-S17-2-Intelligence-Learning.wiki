@@ -46,7 +46,7 @@ The assignment is to put your own creative "spin" on one of the examples (or cre
 * Stanlyn -
 * Yueping -
 * Yun -
-* Zach -
+* Zach - [Family recipes](http://zachcoble.com/itp/noc-wk2/)
 
 ### Post your work - Tuesday Section!
 * Name - [assignment](url) - any notes
