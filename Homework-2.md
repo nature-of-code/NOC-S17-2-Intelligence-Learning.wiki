@@ -40,7 +40,7 @@ The assignment is to put your own creative "spin" on one of the examples (or cre
 * Laura -
 * Miao -
 * Ondina -
-* Richard - [L Tree](https://github.com/Rlapham/NatureOfCode/tree/master/Ltree) [Blog](http://www.richardlaphamblog.com/2017/04/05/evolutionary-l-tree/) 
+* Richard - [L Tree](https://github.com/Rlapham/NatureOfCode/tree/master/Ltree) - [Blog](http://www.richardlaphamblog.com/2017/04/05/evolutionary-l-tree/)
 * Siman - 
 * Wangshu - 
 * Stanlyn -
