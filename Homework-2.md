@@ -28,7 +28,7 @@ The assignment is to put your own creative "spin" on one of the examples (or cre
 
 ### Post your work - Wednesday Section!
 * Name - [assignment](url) - any notes
-* Sejo -
+* Sejo [GA Choreographic Counterpoint](http://escenaconsejo.org/en/blog/itp-blog/spring-2017/the-nature-of-code-intelligence-and-learning/english-ga-choreographic-counterpoint/)
 * Daniel - 
 * Dror - [genetic emojis](https://dodiku.github.io/i_love_genetic_algorithms/) - [GitHub repo](https://github.com/dodiku/i_love_genetic_algorithms)
 * Esther - 
