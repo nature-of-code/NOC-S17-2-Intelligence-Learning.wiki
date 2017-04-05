@@ -39,7 +39,7 @@ The assignment is to put your own creative "spin" on one of the examples (or cre
 * Koji - 
 * Laura -
 * Miao -
-* Ondina -
+* Ondina - [Thesis Drawings Generator](http://www.itpblog.ondinafrate.com/2017/04/04/genetic-algorithms-using-my-thesis-drawings/)
 * Richard - [L Tree](https://github.com/Rlapham/NatureOfCode/tree/master/Ltree) - [Blog](http://www.richardlaphamblog.com/2017/04/05/evolutionary-l-tree/)
 * Siman - 
 * Wangshu - 
