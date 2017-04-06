@@ -26,13 +26,13 @@ Please link to documentation of your presentation below.
 * Wednesday
   * Laura, Sejo [Facial Recognition](https://docs.google.com/a/nyu.edu/presentation/d/1RY6acJMQdEprlu1g2rZlkjtWOPcKQO-dV7z-gIDfRzE/edit?usp=sharing)
   * Wanghu, Dror
-  * Richard, Yueping
 
 ## Week 4 (April 11/12)
 * Tuesday
   * Patrick, Shivanku
   * Nanou, Hayley
 * Wednesday
+  * Richard, Yueping
   * FY, Koji
   * Stanlyn, Jade
 
