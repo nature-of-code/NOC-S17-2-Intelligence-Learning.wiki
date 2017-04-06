@@ -57,7 +57,7 @@ The assignment is to put your own creative "spin" on one of the examples (or cre
 * Anne-Michelle -
 * Hayley - Interactive Selection - Plant version (I will Upload it soon!)
 * Jesal -
-* Ji Young - [Six degrees of Ji Young] (http://www.jiyoungchun.com/2017/03/29/six-degrees-of-ji-young/) 
+* Ji Young - [Logo Generator](http://www.jiyoungchun.com/2017/04/06/logo-generator/) 
 * Lisa - [World Leader Evolutionary Ecosystem - P5](http://lmj.io/projects/noc/worldleaders/), [Documentation](http://lmj.io/world-leader-evo-ecosystem/)
 * Lucy -
 * Michael - 
