@@ -41,5 +41,9 @@ Please link to documentation of your presentation below.
   * JiYoung, Xinyao
   * Shelley, Yuli
 * Wednesday
-  * Yunho, Esther
   * Zach, Jessica
+
+## Week 6 (April 25/26)
+* Wednesday
+  * Yunho, Esther
+
