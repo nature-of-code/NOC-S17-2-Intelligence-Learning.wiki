@@ -27,3 +27,4 @@
 
 ### Post your work - Tuesday Section!
 * Name - [assignment](url) - any notes
+* Mithru - [Movie recommender - expanded - WIP](https://github.com/mithru/NOC-IntelligenceLearning-Exercises/tree/master/02_movie_recommender-expanded)
