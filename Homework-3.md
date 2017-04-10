@@ -29,3 +29,4 @@
 * Name - [assignment](url) - any notes
 * Mithru - [Movie recommender - expanded - WIP](https://github.com/mithru/NOC-IntelligenceLearning-Exercises/tree/master/02_movie_recommender-expanded)
 * Lisa - [KNN Animation](http://lmj.io/projects/noc/knn/), [Documentation](http://lmj.io/knn-animation/)
+* Cris - [Should I connect to wifi or go to a gallery?](https://github.com/cvalenzuela/NOC_Intelligence-Learning/tree/master/assignment3)
