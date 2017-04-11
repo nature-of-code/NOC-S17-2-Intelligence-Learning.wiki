@@ -42,9 +42,10 @@ Please link to documentation of your presentation below.
   * Shelley, Yuli
 * Wednesday
   * Zach, Jessica
+  * Stanlyn, Jade
 
 ## Week 6 (April 25/26)
 * Wednesday
   * Yunho, Esther
-  * Stanlyn, Jade
+  
 
