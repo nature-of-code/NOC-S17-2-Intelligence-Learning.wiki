@@ -34,13 +34,13 @@ Please link to documentation of your presentation below.
   * Nanou, Hayley
 * Wednesday
   * Richard, Yueping
-  * FY, Koji
 
 ## Week 5 (April 18/19)
 * Tuesday
   * JiYoung, Xinyao
   * Shelley, Yuli
 * Wednesday
+  * FY, Koji
   * Zach, Jessica
   * Stanlyn, Jade
 
