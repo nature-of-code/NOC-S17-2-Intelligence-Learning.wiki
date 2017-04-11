@@ -29,7 +29,7 @@ Please link to documentation of your presentation below.
 
 ## Week 4 (April 11/12)
 * Tuesday
-  * Patrick, Shivanku
+  * Patrick, Shivanku [Role of Data in AI](https://docs.google.com/presentation/d/12eJnHYPkNE8xTTw6MT82W7sLGlkCFOK_MOhDp5FTajc/edit?usp=sharing)
   * Nanou, Hayley
 * Wednesday
   * Richard, Yueping
