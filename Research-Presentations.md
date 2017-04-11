@@ -35,7 +35,6 @@ Please link to documentation of your presentation below.
 * Wednesday
   * Richard, Yueping
   * FY, Koji
-  * Stanlyn, Jade
 
 ## Week 5 (April 18/19)
 * Tuesday
@@ -47,4 +46,5 @@ Please link to documentation of your presentation below.
 ## Week 6 (April 25/26)
 * Wednesday
   * Yunho, Esther
+  * Stanlyn, Jade
 
