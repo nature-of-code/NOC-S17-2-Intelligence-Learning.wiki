@@ -20,7 +20,7 @@ Please link to documentation of your presentation below.
 
 ## Week 3 (April 4/5)
 * Tuesday
-  * Anne-Michelle, Ada
+  * Anne-Michelle, Ada [ML & Visual Arts](https://docs.google.com/a/nyu.edu/presentation/d/11OljVWcXr72oxgOuQ8N8QB_v6tFC3oWbJ54N8wI3Qdk/edit?usp=sharing)
   * Cris, Michael [ML: Blurring the line between identity, authorship and privacy
 ](https://docs.google.com/a/nyu.edu/presentation/d/1i5M71EjvsnhB9X5dOwjc9eKl2l1y8LhWMn16kLfgIrk/edit?usp=sharing)
   * Peiyu, Yuchi [AI Chips](https://docs.google.com/a/nyu.edu/presentation/d/1LopxpKwNKkY97J9vqioIv0yl1GYw9EmqKWspE-btwQo/edit?usp=sharing)
