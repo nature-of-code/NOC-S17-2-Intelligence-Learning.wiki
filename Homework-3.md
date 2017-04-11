@@ -29,6 +29,7 @@
 * Cris - [Should I connect to wifi or go to a gallery?](https://github.com/cvalenzuela/NOC_Intelligence-Learning/tree/master/assignment3)
 * Jesal - [Wine Data Set](http://themosaicdragon.com/2017/04/11/week-3-data-set/)
 * Hayley - [Near_Neighbor_Music by motion](https://alpha.editor.p5js.org/Hayley.H/sketches/SJIPzSqpe)
+* Ada - [OneNN Music](https://github.com/AdaZhao1211/noc/tree/master/knn_music)
 
 ### Post your work - Wednesday Section!
 * Name - [assignment](url) - any notes
