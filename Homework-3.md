@@ -30,7 +30,7 @@
 * Jesal - [Wine Data Set](http://themosaicdragon.com/2017/04/11/week-3-data-set/)
 * Hayley - [Near_Neighbor_Music by motion](https://alpha.editor.p5js.org/Hayley.H/sketches/SJIPzSqpe)
 * Ada - [OneNN Music](https://github.com/AdaZhao1211/noc/tree/master/knn_music)
-* Patrick - [Pollen dataset] (https://www.ncdc.noaa.gov/data-access/paleoclimatology-data/datasets/pollen)
+* Patrick - [Pollen dataset](https://www.ncdc.noaa.gov/data-access/paleoclimatology-data/datasets/pollen)
 
 ### Post your work - Wednesday Section!
 * Name - [assignment](url) - any notes
