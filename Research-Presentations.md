@@ -45,7 +45,10 @@ Please link to documentation of your presentation below.
   * Stanlyn, Jade
 
 ## Week 6 (April 25/26)
+* Tuesday
+  * Jesal
 * Wednesday
+  * Daniel
   * Yunho, Esther
   
 
