@@ -35,4 +35,5 @@
 ### Post your work - Wednesday Section!
 * Name - [assignment](url) - any notes
 * Sejo - [kNN Dances (Dijkstra Dances)](https://sejomagno.github.io/kNNDances/kNN/) - [Blog post 1 (Random traversals)](http://escenaconsejo.org/en/blog/itp-blog/spring-2017/the-nature-of-code-intelligence-and-learning/english-knn-dances/) [Blog post 2 (Dijkstra's Algorithm)](http://escenaconsejo.org/en/blog/itp-blog/spring-2017/the-nature-of-code-intelligence-and-learning/english-knn-dances-dijkstra-dances/)
+* Yun - [Oriental Bamboo Flute] (http://alpha.editor.p5js.org/yunchoi/sketches/Bk4N-zoTx)
 
