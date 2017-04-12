@@ -34,7 +34,7 @@ Please link to documentation of your presentation below.
   * Nanou, Hayley
 * Wednesday
   * Richard, Yueping
-  * FY, Koji
+  * FY, Koji [indico](https://github.com/sleepy-maker/indico)
 
 ## Week 5 (April 18/19)
 * Tuesday
