@@ -22,6 +22,13 @@
 ### Questions
 * your question here -name
 
+### Post your work - Wednesday Section!
+* Name - [assignment](url) - any notes
+* Sejo - [kNN Dances (Dijkstra Dances)](https://sejomagno.github.io/kNNDances/kNN/) - [Blog post 1 (Random traversals)](http://escenaconsejo.org/en/blog/itp-blog/spring-2017/the-nature-of-code-intelligence-and-learning/english-knn-dances/) [Blog post 2 (Dijkstra's Algorithm)](http://escenaconsejo.org/en/blog/itp-blog/spring-2017/the-nature-of-code-intelligence-and-learning/english-knn-dances-dijkstra-dances/)
+* Yun - [Oriental Bamboo Flute](http://alpha.editor.p5js.org/yunchoi/sketches/Bk4N-zoTx)
+* Ondina -  [K-NN Seeds](http://www.itpblog.ondinafrate.com/2017/04/11/olympics-sports-based-on-country-and-interest/)
+* Phil - [KNN Visualization](http://philguo.com/blog/2017/k-nearest-neighbor-algorithm-visualization) | [Download executable](https://drive.google.com/a/nyu.edu/file/d/0BzZkI3PxnXtLT3JVQjhGLWFBQjg/view?usp=sharing)
+
 ### Post your work - Tuesday Section!
 * Name - [assignment](url) - any notes
 * Mithru - [Movie recommender - expanded - WIP](https://github.com/mithru/NOC-IntelligenceLearning-Exercises/tree/master/02_movie_recommender-expanded)
@@ -31,10 +38,3 @@
 * Hayley - [Near_Neighbor_Music by motion](https://alpha.editor.p5js.org/Hayley.H/sketches/SJIPzSqpe)
 * Ada - [OneNN Music](https://github.com/AdaZhao1211/noc/tree/master/knn_music)
 * Patrick - [Pollen dataset](https://www.ncdc.noaa.gov/data-access/paleoclimatology-data/datasets/pollen)
-
-### Post your work - Wednesday Section!
-* Name - [assignment](url) - any notes
-* Sejo - [kNN Dances (Dijkstra Dances)](https://sejomagno.github.io/kNNDances/kNN/) - [Blog post 1 (Random traversals)](http://escenaconsejo.org/en/blog/itp-blog/spring-2017/the-nature-of-code-intelligence-and-learning/english-knn-dances/) [Blog post 2 (Dijkstra's Algorithm)](http://escenaconsejo.org/en/blog/itp-blog/spring-2017/the-nature-of-code-intelligence-and-learning/english-knn-dances-dijkstra-dances/)
-* Yun - [Oriental Bamboo Flute](http://alpha.editor.p5js.org/yunchoi/sketches/Bk4N-zoTx)
-* Ondina -  [K-NN Seeds](http://www.itpblog.ondinafrate.com/2017/04/11/olympics-sports-based-on-country-and-interest/)
-* Phil - [KNN Visualization](http://philguo.com/blog/2017/k-nearest-neighbor-algorithm-visualization) | [Download executable](https://drive.google.com/a/nyu.edu/file/d/0BzZkI3PxnXtLT3JVQjhGLWFBQjg/view?usp=sharing)
