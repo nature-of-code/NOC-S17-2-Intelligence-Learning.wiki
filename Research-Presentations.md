@@ -15,7 +15,7 @@ Please link to documentation of your presentation below.
   * Daniel, Lisa
   * Luqian, Mithru
 * Wednesday
-  * Ondina, Phil
+  * Ondina, Phil [The Risks & Benefits of AI](https://drive.google.com/open?id=1cAExOVekVImMpqw6WiKdwVKKWsNCSTMx_B_6wcioX4Q)
   * Miao, Siman
 
 ## Week 3 (April 4/5)
