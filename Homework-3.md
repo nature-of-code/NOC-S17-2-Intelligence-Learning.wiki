@@ -28,6 +28,7 @@
 * Yun - [Oriental Bamboo Flute](http://alpha.editor.p5js.org/yunchoi/sketches/Bk4N-zoTx)
 * Ondina -  [K-NN Seeds](http://www.itpblog.ondinafrate.com/2017/04/11/olympics-sports-based-on-country-and-interest/)
 * Phil - [KNN Visualization](http://philguo.com/blog/2017/k-nearest-neighbor-algorithm-visualization) | [Download executable](https://drive.google.com/a/nyu.edu/file/d/0BzZkI3PxnXtLT3JVQjhGLWFBQjg/view?usp=sharing)
+* Laura - [Nearest Neighbor Arrow Controls] (https://lauraykerr.github.io/nearest%20neighbor/index.html)
 
 ### Post your work - Tuesday Section!
 * Name - [assignment](url) - any notes
