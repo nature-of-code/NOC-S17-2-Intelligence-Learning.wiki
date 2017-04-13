@@ -41,3 +41,4 @@
 * Hayley - [Near_Neighbor_Music by motion](https://alpha.editor.p5js.org/Hayley.H/sketches/SJIPzSqpe)
 * Ada - [OneNN Music](https://github.com/AdaZhao1211/noc/tree/master/knn_music)
 * Patrick - [Pollen dataset](https://www.ncdc.noaa.gov/data-access/paleoclimatology-data/datasets/pollen)
+* Ji Young - [Bouncing Ball Music](https://alpha.editor.p5js.org/loveflora64/sketches/HJhWGKhpx)
