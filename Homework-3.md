@@ -27,6 +27,7 @@
 * Sejo - [kNN Dances (Dijkstra Dances)](https://sejomagno.github.io/kNNDances/kNN/) - [Blog post 1 (Random traversals)](http://escenaconsejo.org/en/blog/itp-blog/spring-2017/the-nature-of-code-intelligence-and-learning/english-knn-dances/) [Blog post 2 (Dijkstra's Algorithm)](http://escenaconsejo.org/en/blog/itp-blog/spring-2017/the-nature-of-code-intelligence-and-learning/english-knn-dances-dijkstra-dances/)
 * Yun - [Oriental Bamboo Flute](http://alpha.editor.p5js.org/yunchoi/sketches/Bk4N-zoTx)
 * Ondina -  [K-NN Seeds](http://www.itpblog.ondinafrate.com/2017/04/11/olympics-sports-based-on-country-and-interest/)
+* Siman -  [Food recommender](http://138.197.66.223:8090/index.html)
 * Phil - [KNN Visualization](http://philguo.com/blog/2017/k-nearest-neighbor-algorithm-visualization) | [Download executable](https://drive.google.com/a/nyu.edu/file/d/0BzZkI3PxnXtLT3JVQjhGLWFBQjg/view?usp=sharing)
 * Laura - [Nearest Neighbor Arrow Controls](https://lauraykerr.github.io/nearest%20neighbor/index.html)
 * Koji - [Subway Entrances Data set](https://github.com/sleepy-maker/DataArt/blob/master/session3/phase3/data/subway.csv)
