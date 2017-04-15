@@ -32,6 +32,7 @@
 * Laura - [Nearest Neighbor Arrow Controls](https://lauraykerr.github.io/nearest%20neighbor/index.html)
 * Koji - [Subway Entrances Data set](https://github.com/sleepy-maker/DataArt/blob/master/session3/phase3/data/subway.csv)
 * Richard [color regression](https://rlapham.github.io/NatureOfCode/colorRegression/) - [blog](http://www.richardlaphamblog.com/2017/04/12/color-regression/)
+* Zach - [prospective data sets](http://zachcoble.com/itp/noc-wk3/)
 
 ### Post your work - Tuesday Section!
 * Name - [assignment](url) - any notes
