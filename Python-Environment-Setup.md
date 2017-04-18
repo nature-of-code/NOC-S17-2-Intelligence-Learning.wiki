@@ -53,7 +53,7 @@ Restart terminal. Now terminal will not use your conda python installation unles
 
 #### 4) Activate environment
 
-````
+```
 $ source activate tensor
 ```
 
