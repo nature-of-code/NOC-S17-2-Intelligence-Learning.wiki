@@ -33,19 +33,19 @@ These instructions will set conda to be your "default" python on your machine (r
 Edit bash profile with 
 
 ```
-$ nano ~/.bash_profile`
+$ nano ~/.bash_profile
 ```
 
 You should see:
 
 ```
 # added by Miniconda3 4.3.11 installer
-export PATH="/Users/danielshiffman/miniconda3/bin:$PATH"
+export PATH="/Users/yourname/miniconda3/bin:$PATH"
 ```
 Change this to:
 
 ```
-alias start_conda 'PATH="/Users/danielshiffman/miniconda3/bin:$PATH"'
+alias start_conda 'PATH="/Users/yourname/miniconda3/bin:$PATH"'
 ```
 
 Restart terminal. Now terminal will not use your conda python installation unless you enter `start_conda`. You could also consider using something like [VirtualEnv](https://virtualenv.pypa.io/en/stable/) instead.
