@@ -7,6 +7,7 @@
 
 # Other
 * [Related Projects and Resources](https://github.com/shiffman/NOC-S17-2-Intelligence-Learning/wiki/References-Resources)
+* [Python Environment Setup](https://github.com/shiffman/NOC-S17-2-Intelligence-Learning/wiki/Python-Environment-Setup)
 
 # Glossaries
 * [Statistics glossary](https://github.com/shiffman/NOC-S17-2-Intelligence-Learning/wiki/Glossary:-Statistics)
