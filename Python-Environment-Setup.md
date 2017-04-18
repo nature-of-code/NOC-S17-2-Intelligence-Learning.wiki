@@ -9,7 +9,7 @@ This page is based on Abhiskek's excellent [Machine Learning Demystified](https:
 #### 2) Open terminal and type:
 
 ```
-bash /path/to/the/file/you/just/downloaded`
+bash /path/to/the/file/you/just/downloaded
 ```
 
 For the path you can drag the bash file you download into your terminal window from where you installed it
