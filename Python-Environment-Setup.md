@@ -5,8 +5,7 @@ This page is based on Abhiskek's excellent [Machine Learning Demystified](https:
 #### 1) Install miniconda 
 - Go to https://conda.io/miniconda.html 
 - Choose Python 3.6 Mac OSX 64-bit (bash installer) and download
-   
-#### 2) Open terminal and type:
+- Open terminal and type:
 
 ```
 bash /path/to/the/file/you/just/downloaded
@@ -20,7 +19,7 @@ bash /path/to/the/file/you/just/downloaded
    - Type: `conda info`
    - If it prints out some stuff then it has installed correctly
    
-#### 3) Create an environment
+#### 2) Create an environment
 
 ```
 conda create -n tensor python=3.5.2
@@ -28,7 +27,7 @@ conda create -n tensor python=3.5.2
 
 You can name it something other than 'tensor' if you prefer.) Type: `y` (and press Enter). This will create a conda environment with the name 'tensor' and python version 3.5.2
 
-#### 4) Turn off conda by default
+#### 3) Turn off conda by default
 These instructions will set conda to be your "default" python on your machine (rather than the usual python 2 that comes pre-installed on a mac.) If you would prefer to turn this off, you have to edit your `bash_profile` (a configuration file for terminal.) Use these steps.
 
 Edit bash profile with 
