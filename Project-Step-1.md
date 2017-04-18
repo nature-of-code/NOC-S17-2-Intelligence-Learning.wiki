@@ -1,0 +1,11 @@
+## Due Tuesday/Wednesday April 25/26
+
+Now is the time to take the concepts and apply them to a project idea. The project can be anything that builds off of or is inspired by the concepts we've covered these seven weeks. It can simply be a visual experiment or a piece of a larger project you are building for another context (thesis, another class, etc.). You should also feel free to think non-traditionally, i.e. your project need not involve a p5.js sketch.
+
+For the first step, you should create a webpage (I recommend using github pages or a blog post) with concise and simple documentation of the idea. The documentation should include some initial results (code sketches, images, generated text, etc.) that test out different aspects of the idea.
+
+I leave it up to you to decide what to include, but at a minimum something like:
+  * Title
+  * What is it in one sentence?
+  * Visual mock-up: hand-drawn, made in photoshop/illustrator/etc.
+  * Documentation of results (code sketches, generated images, text, etc.) demonstrating an aspect of the larger concept.
