@@ -71,7 +71,7 @@ Type `y` and press enter.
 
 #### 6) Install python packages
 
-Create a file called `requirements.txt` and paste the following into it. You can also grab this[requirements.txt](https://github.com/shiffman/NOC-S17-2-Intelligence-Learning/blob/master/week5-cnn-rnn-tensorflow/requirements.txt) 
+Create a file called `requirements.txt` and paste the following into it. You can also grab this [requirements.txt](https://github.com/shiffman/NOC-S17-2-Intelligence-Learning/blob/master/week5-cnn-rnn-tensorflow/requirements.txt) 
 
 ```
 Flask==0.12.1
