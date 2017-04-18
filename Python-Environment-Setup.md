@@ -11,9 +11,8 @@ This page is based on Abhiskek's excellent [Machine Learning Demystified](https:
 ```
 bash /path/to/the/file/you/just/downloaded
 ```
+(For the path you can drag the bash file you download into your terminal window from where you installed it.)
 
-For the path you can drag the bash file you download into your terminal window from where you installed it
-   - Press `Enter` to continue
    - Review the license and approve the license terms - type in `yes` and press enter
    - Press `Enter` again to confirm the location of install
    - Type `yes` when it asks you if the install location should be prepended to PATH
