@@ -31,7 +31,7 @@ Please link to documentation of your presentation below.
 ## Week 4 (April 11/12)
 * Tuesday
   * Patrick, Shivanku [Role of Data in AI](https://docs.google.com/presentation/d/12eJnHYPkNE8xTTw6MT82W7sLGlkCFOK_MOhDp5FTajc/edit?usp=sharing)
-  * Nanou, Hayley
+  * Nanou, Hayley [Emotion Detecting with Voice](https://docs.google.com/presentation/d/14k6FM8AacT2rXapoRmSyml8CusDFS2oa-fBmVfLyNlE/edit)
 * Wednesday
   * Richard, Yueping
   * FY, Koji [indico](https://github.com/sleepy-maker/indico)
