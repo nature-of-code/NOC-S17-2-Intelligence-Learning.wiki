@@ -42,7 +42,7 @@ Please link to documentation of your presentation below.
   * Shelley, Yuli
 * Wednesday
   * FY 
-  * Stanlyn, Jade
+  * Stanlyn, Jade [DL] (https://docs.google.com/presentation/d/1FezzNbBKpW2lqKAxaDikAz_6XgocmFQww2trouH9isI/edit#slide=id.g1d820ac99d_0_75)
 
 ## Week 6 (April 25/26)
 * Tuesday
