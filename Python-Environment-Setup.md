@@ -45,7 +45,7 @@ export PATH="/Users/yourname/miniconda3/bin:$PATH"
 Change this to:
 
 ```
-alias start_conda 'PATH="/Users/yourname/miniconda3/bin:$PATH"'
+alias start_conda='PATH="/Users/yourname/miniconda3/bin:$PATH"'
 ```
 
 Restart terminal. Now terminal will not use your conda python installation unless you enter `start_conda`. You could also consider using something like [VirtualEnv](https://virtualenv.pypa.io/en/stable/) instead.
