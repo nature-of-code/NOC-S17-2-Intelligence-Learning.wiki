@@ -34,20 +34,21 @@ Please link to documentation of your presentation below.
   * Nanou, Hayley [Emotion Detecting with Voice](https://docs.google.com/presentation/d/14k6FM8AacT2rXapoRmSyml8CusDFS2oa-fBmVfLyNlE/edit)
 * Wednesday
   * Richard, Yueping
-  * FY, Koji [indico](https://github.com/sleepy-maker/indico)
+  * Koji [indico](https://github.com/sleepy-maker/indico)
 
 ## Week 5 (April 18/19)
 * Tuesday
   * JiYoung, Xinyao
   * Shelley, Yuli
 * Wednesday
-  * Zach, Jessica
+  * FY 
   * Stanlyn, Jade
 
 ## Week 6 (April 25/26)
 * Tuesday
   * Jesal
 * Wednesday
+  * Zach, Jessica
   * Daniel
   * Yunho, Esther
   
