@@ -9,3 +9,9 @@ I leave it up to you to decide what to include, but at a minimum something like:
   * What is it in one sentence?
   * Visual mock-up: hand-drawn, made in photoshop/illustrator/etc.
   * Documentation of results (code sketches, generated images, text, etc.) demonstrating an aspect of the larger concept.
+
+### Post your work - Tuesday Section!
+* Name - [assignment](url) - any notes
+
+### Post your work - Wednesday Section!
+* Name - [assignment](url) - any notes
