@@ -16,5 +16,6 @@ I leave it up to you to decide what to include, but at a minimum something like:
 ### Post your work - Wednesday Section!
 * Sejo - [Artificial (?) Antidancer](http://escenaconsejo.org/en/blog/itp-blog/spring-2017/the-nature-of-code-intelligence-and-learning/english-final-project-proposal-artificial-antidancer/)
 * Koji - [MJ never dies(?)](https://github.com/sleepy-maker/Nature-of-Code/tree/master/final_assignment) generate midi files by Magenta
+* Mithru - [Decoding ciphers using Genetic Algorithms - should I also add a question mark on my title(?)](http://blog.mithru.com/algorithm-to-decode-substitution-ciphers/)
 * Name - [assignment](url) - any notes
 
