@@ -18,6 +18,7 @@ I leave it up to you to decide what to include, but at a minimum something like:
 * Peiyu - [Using genetic algorithm to get the best movement in Unity](http://www.peiyu-luo.com/2017/04/24/using-genetic-algorithm-get-best-walking-circle-unity/)
 * Yao - [Automatic Human Mocap Data Classification](http://itp.wangxinyao-design.com/final/)
 * Ji - [Restaurant Recommendations based on Facial Expression Detection](http://www.jiyoungchun.com/2017/04/25/intelligence-and-learning-proposal/)
+* Anne-Michelle - [Case by Case](http://www.a-m-gallero.com/2017/04/25/nature-of-code-final-project-step-1/) 
 * Name - [assignment](url) - any notes
 
 ### Post your work - Wednesday Section!
