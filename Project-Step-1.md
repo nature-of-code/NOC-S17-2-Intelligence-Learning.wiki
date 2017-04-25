@@ -20,6 +20,7 @@ I leave it up to you to decide what to include, but at a minimum something like:
 * Ji - [Restaurant Recommendations based on Facial Expression Detection](http://www.jiyoungchun.com/2017/04/25/intelligence-and-learning-proposal/)
 * Anne-Michelle - [Case by Case](http://www.a-m-gallero.com/2017/04/25/nature-of-code-final-project-step-1/) 
 * Nanou - [human behavior](http://www.nanoud.com/category/nature-of-code-intelligence-learning/) - any notes
+* Patrick - [LSTbM - a lyric generator](https://gist.github.com/letspresto/3f37791019b4edbbe91c7be38b824d74)
 
 ### Post your work - Wednesday Section!
 * Sejo - [Artificial (?) Antidancer](http://escenaconsejo.org/en/blog/itp-blog/spring-2017/the-nature-of-code-intelligence-and-learning/english-final-project-proposal-artificial-antidancer/)
