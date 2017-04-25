@@ -19,7 +19,7 @@ I leave it up to you to decide what to include, but at a minimum something like:
 * Yao - [Automatic Human Mocap Data Classification](http://itp.wangxinyao-design.com/final/)
 * Ji - [Restaurant Recommendations based on Facial Expression Detection](http://www.jiyoungchun.com/2017/04/25/intelligence-and-learning-proposal/)
 * Anne-Michelle - [Case by Case](http://www.a-m-gallero.com/2017/04/25/nature-of-code-final-project-step-1/) 
-* Name - [assignment](url) - any notes
+* Nanou - [human behavior](http://www.nanoud.com/category/nature-of-code-intelligence-learning/) - any notes
 
 ### Post your work - Wednesday Section!
 * Sejo - [Artificial (?) Antidancer](http://escenaconsejo.org/en/blog/itp-blog/spring-2017/the-nature-of-code-intelligence-and-learning/english-final-project-proposal-artificial-antidancer/)
