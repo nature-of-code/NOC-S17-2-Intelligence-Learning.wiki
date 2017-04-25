@@ -16,10 +16,10 @@ I leave it up to you to decide what to include, but at a minimum something like:
 * Cris - [NN Plots](https://github.com/cvalenzuela/NOC_Intelligence-Learning/blob/master/final/)
 * Mithru - [Decoding ciphers using Genetic Algorithms - should I also add a question mark on my title(?)](http://blog.mithru.com/algorithm-to-decode-substitution-ciphers/) - _I say yes (?) - Sejo_
 * Peiyu - [Using genetic algorithm to get the best movement in Unity](http://www.peiyu-luo.com/2017/04/24/using-genetic-algorithm-get-best-walking-circle-unity/)
+* Yao - [Automatic Human Mocap Data Classification](http://itp.wangxinyao-design.com/final/)
 * Name - [assignment](url) - any notes
 
 ### Post your work - Wednesday Section!
 * Sejo - [Artificial (?) Antidancer](http://escenaconsejo.org/en/blog/itp-blog/spring-2017/the-nature-of-code-intelligence-and-learning/english-final-project-proposal-artificial-antidancer/)
 * Koji - [MJ never dies(?)](https://github.com/sleepy-maker/Nature-of-Code/tree/master/final_assignment) generate midi files by Magenta
 * Name - [assignment](url) - any notes
-
