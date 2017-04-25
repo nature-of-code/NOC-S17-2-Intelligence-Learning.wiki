@@ -15,6 +15,7 @@ I leave it up to you to decide what to include, but at a minimum something like:
 * Ada - [Fooling the Machine(?) - help me choose one](https://adazhaoblog.wordpress.com/2017/04/24/fooling-the-machine_proposal/)
 * Cris - [NN Plots](https://github.com/cvalenzuela/NOC_Intelligence-Learning/blob/master/final/)
 * Mithru - [Decoding ciphers using Genetic Algorithms - should I also add a question mark on my title(?)](http://blog.mithru.com/algorithm-to-decode-substitution-ciphers/) - _I say yes (?) - Sejo_
+* Peiyu - [Using genetic algorithm to get the best movement in Unity](http://www.peiyu-luo.com/2017/04/24/using-genetic-algorithm-get-best-walking-circle-unity/)
 * Name - [assignment](url) - any notes
 
 ### Post your work - Wednesday Section!
