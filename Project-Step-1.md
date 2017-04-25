@@ -12,6 +12,7 @@ I leave it up to you to decide what to include, but at a minimum something like:
 
 ### Post your work - Tuesday Section!
 * Lisa - [Binary We](http://lmj.io/final-proposal/)
+* Ada - [Fooling the Machine(?) - help me choose one](https://adazhaoblog.wordpress.com/2017/04/24/fooling-the-machine_proposal/)
 * Name - [assignment](url) - any notes
 
 ### Post your work - Wednesday Section!
