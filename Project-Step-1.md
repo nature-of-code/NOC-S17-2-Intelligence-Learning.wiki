@@ -11,6 +11,7 @@ I leave it up to you to decide what to include, but at a minimum something like:
   * Documentation of results (code sketches, generated images, text, etc.) demonstrating an aspect of the larger concept.
 
 ### Post your work - Tuesday Section!
+* Lisa - [Binary We](http://lmj.io/final-proposal/)
 * Name - [assignment](url) - any notes
 
 ### Post your work - Wednesday Section!
