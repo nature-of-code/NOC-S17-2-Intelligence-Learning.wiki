@@ -27,4 +27,5 @@ I leave it up to you to decide what to include, but at a minimum something like:
 * Sejo - [Artificial (?) Antidancer](http://escenaconsejo.org/en/blog/itp-blog/spring-2017/the-nature-of-code-intelligence-and-learning/english-final-project-proposal-artificial-antidancer/)
 * Koji - [MJ never dies(?)](https://github.com/sleepy-maker/Nature-of-Code/tree/master/final_assignment) generate midi files by Magenta or [FaceSwap](https://github.com/sleepy-maker/FaceSwap)
 * Jess - [Can I Eat This Mushroom?](http://itp.jscottdutcher.com/?p=381)
+* Ondina - [Generating Drawings](http://www.itpblog.ondinafrate.com/2017/04/25/generating-drawings-using-genetic-algorithms/)
 * Name - [assignment](url) - any notes
