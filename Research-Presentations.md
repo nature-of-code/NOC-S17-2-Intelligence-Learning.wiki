@@ -50,6 +50,6 @@ Please link to documentation of your presentation below.
 * Wednesday
   * Zach, Jessica
   * Daniel
-  * Yunho, Esther
+  * Yunho, Esther [Generative Design] (https://docs.google.com/presentation/d/1HO3_hvEXO9BrSrIOaQtsUku__wRFPjP1gpuhIMxqiiY/edit#slide=id.g1d84ee1ec7_0_0)
   
 
