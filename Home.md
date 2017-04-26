@@ -4,6 +4,7 @@
 * [Homework 2](https://github.com/shiffman/NOC-S17-2-Intelligence-Learning/wiki/Homework-2)
 * [Homework 3](https://github.com/shiffman/NOC-S17-2-Intelligence-Learning/wiki/Homework-3)
 * [Project Step 1](https://github.com/shiffman/NOC-S17-2-Intelligence-Learning/wiki/Project-Step-1)
+* [Project Presentations + Documentation](https://github.com/shiffman/NOC-S17-2-Intelligence-Learning/wiki/Project)
 
 # Other
 * [Related Projects and Resources](https://github.com/shiffman/NOC-S17-2-Intelligence-Learning/wiki/References-Resources)
