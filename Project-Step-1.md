@@ -29,4 +29,4 @@ I leave it up to you to decide what to include, but at a minimum something like:
 * Jess - [Can I Eat This Mushroom?](http://itp.jscottdutcher.com/?p=381)
 * Ondina - [Generating Drawings](http://www.itpblog.ondinafrate.com/2017/04/25/generating-drawings-using-genetic-algorithms/)
 * Yueping - [GA for designing ground plan in video games](https://yuepingwang.wordpress.com/2017/04/26/nature-of-code-intelligence-and-learning-final-project-proposal/)
-*Esther - [Neural Network Visualization](https://estherhersh.github.io/NetworkVis/)
+* Esther - [Neural Network Visualization](https://estherhersh.github.io/NetworkVis/)
