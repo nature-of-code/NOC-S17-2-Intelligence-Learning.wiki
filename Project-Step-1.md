@@ -30,3 +30,4 @@ I leave it up to you to decide what to include, but at a minimum something like:
 * Ondina - [Generating Drawings](http://www.itpblog.ondinafrate.com/2017/04/25/generating-drawings-using-genetic-algorithms/)
 * Yueping - [GA for designing ground plan in video games](https://yuepingwang.wordpress.com/2017/04/26/nature-of-code-intelligence-and-learning-final-project-proposal/)
 * Esther - [Neural Network Visualization](https://estherhersh.github.io/NetworkVis/)
+* Zach [Wikipediae](http://zachcoble.com/itp/noc-wk5/)
