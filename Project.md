@@ -18,7 +18,7 @@
 * If you are presenting outside of room 50, please indicate below.
 
 ### Post your work - Tuesday Section!
-* Lisa
+* Lisa - (Documentation)[http://lmj.io/noc-final-binary-we/], (Live Sketch)[http://lmj.io/projects/binarywe/]
 * Jesal
 * Hayley
 * Shivanku
