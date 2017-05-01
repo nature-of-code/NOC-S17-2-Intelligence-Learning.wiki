@@ -45,8 +45,8 @@
 * Esther
 * Jessica
 * Sejo
-* Daniel
 * BREAK
+* Daniel
 * Yun
 * Stanlyn
 * Wangshu
