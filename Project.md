@@ -14,5 +14,24 @@
 * If you are presenting outside of room 50, please indicate below.
 
 ### Post your work - Tuesday Section!
+* Lisa
+* Jesal
+* Hayley
+* Shivanku
+* Cris
+* Peiyu
+* Shelley
+* Mithru
+* Yao
+* Lucie
+* BREAK
+* Yuchi
+* Nanou
+* Yuli
+* Ji Young
+* Ada
+* Michael
+* Anne-Michelle
+* Patrick
 
 ### Post your work - Wednesday Section! 
