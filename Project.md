@@ -1,6 +1,10 @@
 # Final Project Presentations and Documentation
 
-* Final project presentations are **Tuesday, May 2nd** and **Wednesday, May 3rd**. In class presentations will be approximately 6 minutes each, I will be strict about the time.
+* Final project presentations are **Tuesday, May 2nd** and **Wednesday, May 3rd**. In class presentations will be approximately 5 minutes each (with 1-2 minutes for questions), I will be strict about the time.
+* It's expected that these won't be finished projects or that your work for this class might be a smalle component of another larger project. You can approach your presentation as follows:
+  * What is your idea? (1 minute)
+  * What did you implement so far? (2-3 minutes)
+  * What did you learn / what are your next steps? (1 minute)
 * Please post your final project documentation to a web page (blog post is fine) and link next to your name below. This is due **Friday, May 12**.
 * It's up to you to figure out how to best document your project, here are some loose guidelines if you aren't sure what to include.
     * Title
