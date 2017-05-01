@@ -35,3 +35,23 @@
 * Patrick
 
 ### Post your work - Wednesday Section! 
+* Jade
+* Phil
+* Siman
+* Zach
+* Laura
+* Miao
+* Yueping
+* Esther
+* Jessica
+* Sejo
+* Daniel
+* BREAK
+* Yun
+* Stanlyn
+* Wangshu
+* Richard
+* Koji
+* Ondina
+* Dror
+* FY
