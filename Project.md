@@ -21,7 +21,7 @@
 * Lisa - [Documentation](http://lmj.io/noc-final-binary-we/), [Live Sketch](http://lmj.io/projects/binarywe/)
 * Jesal
 * Hayley
-* Shivanku
+* Shivanku - [Decontextualize](http://blog.shivanku.com/2017/05/01/depersonalize-localize/)
 * Cris - [Sequential Stories](https://github.com/cvalenzuela/sequential-stories)
 * Peiyu
 * Shelley [post](http://www.shelleyhu.com/2017/05/02/rgb-astar/)
