@@ -27,8 +27,8 @@
 * Shelley
 * Mithru - [code](https://github.com/mithru/NOC-IntelligenceLearning-Exercises/tree/master/GA_cipher2), [blog](http://blog.mithru.com/algorithm-to-decode-substitution-ciphers/)
 * Yao
-* Lucie
 * BREAK
+* Lucie
 * Yuchi
 * Nanou
 * Yuli
