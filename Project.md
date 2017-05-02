@@ -36,7 +36,7 @@
 * Ada
 * Michael
 * Anne-Michelle
-* Patrick
+* Patrick [code](https://github.com/letspresto/lcdLSTM)
 
 ### Post your work - Wednesday Section! 
 * Jade
