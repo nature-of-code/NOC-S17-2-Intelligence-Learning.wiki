@@ -22,7 +22,7 @@
 * Jesal
 * Hayley
 * Shivanku
-* Cris
+* Cris - [Sequential Stories](https://github.com/cvalenzuela/sequential-stories)
 * Peiyu
 * Shelley
 * Mithru
