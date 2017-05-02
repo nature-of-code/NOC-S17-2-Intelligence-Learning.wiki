@@ -55,7 +55,7 @@
 * Stanlyn
 * Wangshu
 * Richard
-* Koji
+* Koji [Experiment of Magenta](https://github.com/sleepy-maker/The-Nature-of-Code/tree/master/final_assignment)
 * Ondina
 * Dror
 * FY
