@@ -56,6 +56,6 @@
 * Wangshu
 * Richard
 * Koji [Experiment of Magenta](https://github.com/sleepy-maker/The-Nature-of-Code/tree/master/final_assignment)
-* Ondina
+* Ondina [Experiments using CNN](https://docs.google.com/a/nyu.edu/presentation/d/1YZT9bwyH0E2hP8nvbTFQRkm1529Fnj8pv9oTSSZUXFE/edit?usp=sharing) [Documentation](http://www.itpblog.ondinafrate.com/2017/05/02/experiments-using-cnn/)
 * Dror
 * FY
