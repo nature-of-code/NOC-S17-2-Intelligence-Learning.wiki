@@ -40,7 +40,7 @@
 
 ### Post your work - Wednesday Section! 
 * Jade
-* Phil
+* Phil Place Recognition [Github](https://github.com/philcn/Places365) [Project Site](http://places.csail.mit.edu/)
 * Siman
 * Zach
 * Laura
