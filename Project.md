@@ -48,7 +48,7 @@
 * Yueping
 * Esther
 * Jessica
-* Sejo
+* Sejo [Artificial (?) Antidancer](http://eccs.world/artificialantidancer) 
 * BREAK
 * Daniel
 * Yun
