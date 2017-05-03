@@ -51,7 +51,7 @@
 * Sejo [Artificial (?) Antidancer](http://eccs.world/artificialantidancer) 
 * BREAK
 * Daniel
-* Yun [Look At Me](https://github.com/NYUNN/Look_At_Me)
+* Yun [On the Pulse of Morning](https://github.com/NYUNN/Look_At_Me)
 * Stanlyn
 * Wangshu
 * Richard
