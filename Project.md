@@ -42,7 +42,7 @@
 * Jade
 * Phil Place Recognition [Github](https://github.com/philcn/Places365) [Project Site](http://places.csail.mit.edu/)
 * Siman
-* Zach
+* Zach [Wikipedia](http://zachcoble.com/itp/noc-wk7/)
 * Laura
 * Miao
 * Yueping
