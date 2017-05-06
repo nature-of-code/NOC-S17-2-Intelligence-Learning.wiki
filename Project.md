@@ -31,7 +31,7 @@
 * Lucie
 * Yuchi
 * Nanou
-* Yuli
+* Yuli - [Word Land Route](https://github.com/yulicai/NOC_Intelligence-Learning/tree/master/word_land_route)
 * Ji Young
 * Ada
 * Michael
