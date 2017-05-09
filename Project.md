@@ -43,7 +43,7 @@
 * Phil [Scene Recognition](http://philguo.com/blog/2017/image-scene-recognition-in-cpp/)
 * Siman
 * Zach [Wikipedia](http://zachcoble.com/itp/noc-wk7/)
-* Laura
+* Laura [Six Degrees of Robert Johnson](http://itpblog.laurakerry.com/2017/05/09/nature-of-code-final-six-degrees-of-robert-johnson/)
 * Miao
 * Yueping
 * Esther
