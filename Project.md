@@ -40,7 +40,7 @@
 
 ### Post your work - Wednesday Section! 
 * Jade
-* Phil Place Recognition [Github](https://github.com/philcn/Places365) [Project Site](http://places.csail.mit.edu/)
+* Phil [Scene Recognition](http://philguo.com/blog/2017/image-scene-recognition-in-cpp/)
 * Siman
 * Zach [Wikipedia](http://zachcoble.com/itp/noc-wk7/)
 * Laura
