@@ -35,7 +35,7 @@
 * Ji Young
 * Ada - [Fooling the Machine](https://github.com/AdaZhao1211/noc/tree/master/fooling_the_machine)
 * Michael
-* Anne-Michelle
+* Anne-Michelle [Case by Case] (http://www.a-m-gallero.com/2017/05/02/nature-of-code-final-project/)
 * Patrick [code](https://github.com/letspresto/lcdLSTM)
 
 ### Post your work - Wednesday Section! 
