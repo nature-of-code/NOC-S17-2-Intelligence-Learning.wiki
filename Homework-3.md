@@ -44,3 +44,4 @@
 * Ada - [OneNN Music](https://github.com/AdaZhao1211/noc/tree/master/knn_music)
 * Patrick - [Pollen dataset](https://www.ncdc.noaa.gov/data-access/paleoclimatology-data/datasets/pollen)
 * Ji Young - [Bouncing Ball Music](https://alpha.editor.p5js.org/loveflora64/sketches/HJhWGKhpx)
+* Anne-Michelle Gallero - [Blog/DataSets](http://www.a-m-gallero.com/2017/04/11/nature-of-code-exercise-3-datasets/)
