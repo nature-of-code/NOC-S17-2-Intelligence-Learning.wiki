@@ -33,7 +33,7 @@
 * Nanou
 * Yuli - [Word Land Route](https://github.com/yulicai/NOC_Intelligence-Learning/tree/master/word_land_route)
 * Ji Young
-* Ada
+* Ada - [Fooling the Machine](https://github.com/AdaZhao1211/noc/tree/master/fooling_the_machine)
 * Michael
 * Anne-Michelle
 * Patrick [code](https://github.com/letspresto/lcdLSTM)
