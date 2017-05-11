@@ -64,7 +64,7 @@ The assignment is to put your own creative "spin" on one of the examples (or cre
 * Name - [assignment](url) - any notes
 * Cristóbal Valenzuela - [BFS with Wikipedia articles and words/terms](https://github.com/cvalenzuela/NOC_Intelligence-Learning/tree/master/assignment1)
 * Yuli - [AStar in 3D using webgl in threejs](https://github.com/yulicai/NOC_Intelligence-Learning/tree/master/AStar_3D_webgl)
-* Anne-Michelle -
+* Anne-Michelle - [Blog] (http://www.a-m-gallero.com/2017/03/28/nature-of-code-exercise-1-binary-tree/)
 * Hayley -[Blog](http://www.hhayley.com/2017/03/28/noc-binary-tree-bokeh-image-translator/) [Bokeh light translator](http://alpha.editor.p5js.org/Hayley.H/sketches/rJMTN0whx)
 * Jesal -
 * Ji Young - [Six degrees of Ji Young](http://www.jiyoungchun.com/2017/03/29/six-degrees-of-ji-young/)
