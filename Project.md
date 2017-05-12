@@ -23,8 +23,8 @@
 * Hayley
 * Shivanku - [Decontextualize](http://blog.shivanku.com/2017/05/01/depersonalize-localize/)
 * Cris - [Sequential Stories](https://github.com/cvalenzuela/sequential-stories)
-* Peiyu - [post](http://www.shelleyhu.com/2017/05/02/rgb-astar/)
-* Shelley [post](http://www.peiyu-luo.com/2017/05/12/using-genetic-algorithm-optimize-rigged-character-movement-unity/)
+* Peiyu - [post](http://www.peiyu-luo.com/2017/05/12/using-genetic-algorithm-optimize-rigged-character-movement-unity/)
+* Shelley [post](http://www.shelleyhu.com/2017/05/02/rgb-astar/)
 * Mithru - [code](https://github.com/mithru/NOC-IntelligenceLearning-Exercises/tree/master/GA_cipher2), [blog](http://blog.mithru.com/algorithm-to-decode-substitution-ciphers/)
 * Yao
 * BREAK
