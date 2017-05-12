@@ -29,7 +29,7 @@
 * Yao
 * BREAK
 * Lucie
-* Yuchi
+* Yuchi [rhythm generater](http://yuchima.com/Rhythm-Generator)
 * Nanou
 * Yuli - [Word Land Route](https://github.com/yulicai/NOC_Intelligence-Learning/tree/master/word_land_route)
 * Ji Young
