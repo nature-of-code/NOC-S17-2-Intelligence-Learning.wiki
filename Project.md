@@ -41,7 +41,7 @@
 ### Post your work - Wednesday Section! 
 * Jade
 * Phil [Scene Recognition](http://philguo.com/blog/2017/image-scene-recognition-in-cpp/)
-* Siman
+* Siman[food recommender](http://www.simanly.com/2017/05/12/final-documentation-food-recommender/)
 * Zach [Wikipedia](http://zachcoble.com/itp/noc-wk7/)
 * Laura [Six Degrees of Robert Johnson](http://itpblog.laurakerry.com/2017/05/09/nature-of-code-final-six-degrees-of-robert-johnson/)
 * Miao
