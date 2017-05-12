@@ -46,7 +46,7 @@
 * Laura [Six Degrees of Robert Johnson](http://itpblog.laurakerry.com/2017/05/09/nature-of-code-final-six-degrees-of-robert-johnson/)
 * Miao
 * Yueping
-* Esther
+* Esther   [Network Visualization](https://estherhersh.github.io/NetworkVis/)  
 * Jessica
 * Sejo [Artificial (?) Antidancer](http://eccs.world/artificialantidancer) 
 * BREAK
