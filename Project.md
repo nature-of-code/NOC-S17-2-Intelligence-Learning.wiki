@@ -54,7 +54,7 @@
 * Yun [On the Pulse of Morning](https://github.com/NYUNN/Look_At_Me)
 * Stanlyn
 * Wangshu [GA Chords](http://www.sunwangshu.com/projects/spring-2017/noc/gachords/) / [Documentation](http://www.sunwangshu.com/spring-2017/noc/ga-chords/)
-* Richard
+* Richard [Blog](http://www.richardlaphamblog.com/2017/05/02/kiethrnn/)
 * Koji [Experiment of Magenta MJ never dies(?)](https://github.com/sleepy-maker/The-Nature-of-Code/tree/master/final_assignment)
 * Ondina [Experiments using CNN](https://docs.google.com/a/nyu.edu/presentation/d/1YZT9bwyH0E2hP8nvbTFQRkm1529Fnj8pv9oTSSZUXFE/edit?usp=sharing) [Documentation](http://www.itpblog.ondinafrate.com/2017/05/02/experiments-using-cnn/)
 * Dror - [repo](https://github.com/dodiku/audio_noise_clustering), [presentation](https://dodiku.github.io/audio_noise_clustering/keynote/Final_Project_Dror_Ayalon_NOC.pdf), [page with audio results](https://dodiku.github.io/audio_noise_clustering/results/)
