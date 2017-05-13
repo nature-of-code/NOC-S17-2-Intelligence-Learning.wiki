@@ -47,7 +47,7 @@
 * Miao
 * Yueping
 * Esther   [Network Visualization](https://estherhersh.github.io/NetworkVis/)  
-* Jessica
+* Jessica [Book Cover v2](http://itp.jscottdutcher.com/?p=385)
 * Sejo [Artificial (?) Antidancer](http://eccs.world/artificialantidancer) 
 * BREAK
 * Daniel
