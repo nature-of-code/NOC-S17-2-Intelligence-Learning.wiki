@@ -20,7 +20,7 @@
 ### Post your work - Tuesday Section!
 * Lisa - [Documentation](http://lmj.io/noc-final-binary-we/), [Live Sketch](http://lmj.io/projects/binarywe/)
 * Jesal
-* Hayley
+* Hayley -[Documentation](http://www.hhayley.com/2017/05/03/noc-final-hybrid-fruit-generator/),[Code](http://alpha.editor.p5js.org/Hayley.H/sketches/HkMEXpXe-)
 * Shivanku - [Decontextualize](http://blog.shivanku.com/2017/05/01/depersonalize-localize/)
 * Cris - [Sequential Stories](https://github.com/cvalenzuela/sequential-stories)
 * Peiyu - [post](http://www.peiyu-luo.com/2017/05/12/using-genetic-algorithm-optimize-rigged-character-movement-unity/)
