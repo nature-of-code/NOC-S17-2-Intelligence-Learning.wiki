@@ -44,7 +44,7 @@
 * Siman[food recommender](http://www.simanly.com/2017/05/12/final-documentation-food-recommender/)
 * Zach [Wikipedia](http://zachcoble.com/itp/noc-wk7/)
 * Laura [Six Degrees of Robert Johnson](http://itpblog.laurakerry.com/2017/05/09/nature-of-code-final-six-degrees-of-robert-johnson/)
-* Miao
+* Miao [flappy bird motify] (https://github.com/soloviola/Neural-Network-p5/tree/flappybird/modify)
 * Yueping  [Algorithmic Maze](https://yuepingwang.wordpress.com/2017/05/13/nature-of-code-intelligence-and-learning-final-project-update/)  
 * Esther   [Network Visualization](https://estherhersh.github.io/NetworkVis/)  
 * Jessica [Book Cover v2](http://itp.jscottdutcher.com/?p=385)
