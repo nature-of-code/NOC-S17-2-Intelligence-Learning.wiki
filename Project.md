@@ -50,7 +50,7 @@
 * Jessica [Book Cover v2](http://itp.jscottdutcher.com/?p=385)
 * Sejo [Artificial (?) Antidancer](http://eccs.world/artificialantidancer) 
 * BREAK
-* Daniel
+* Daniel[doc](http://www.danielsilber-baker.com/nature-of-code-part-2-final/) [the thing](http://danielsilber-baker.com/neuralYMTK/)
 * Yun [On the Pulse of Morning](https://github.com/NYUNN/Look_At_Me)
 * Stanlyn
 * Wangshu [GA Chords](http://www.sunwangshu.com/projects/spring-2017/noc/gachords/) / [Documentation](http://www.sunwangshu.com/spring-2017/noc/ga-chords/)
