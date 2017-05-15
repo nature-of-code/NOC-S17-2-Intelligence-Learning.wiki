@@ -39,7 +39,7 @@
 * Patrick [code](https://github.com/letspresto/lcdLSTM)
 
 ### Post your work - Wednesday Section! 
-* Jade
+* Jade [geometry in architecture](http://www.jingfei-lin.com/2017/05/15/geometry-in-architecture/)
 * Phil [Scene Recognition](http://philguo.com/blog/2017/image-scene-recognition-in-cpp/)
 * Siman[food recommender](http://www.simanly.com/2017/05/12/final-documentation-food-recommender/)
 * Zach [Wikipedia](http://zachcoble.com/itp/noc-wk7/)
