@@ -19,7 +19,7 @@
 
 ### Post your work - Tuesday Section!
 * Lisa - [Documentation](http://lmj.io/noc-final-binary-we/), [Live Sketch](http://lmj.io/projects/binarywe/)
-* Jesal
+* Jesal - [Documentation] (http://themosaicdragon.com/2017/05/01/nature-of-code-final/)
 * Hayley -[Documentation](http://www.hhayley.com/2017/05/03/noc-final-hybrid-fruit-generator/),[Code](http://alpha.editor.p5js.org/Hayley.H/sketches/HkMEXpXe-)
 * Shivanku - [Decontextualize](http://blog.shivanku.com/2017/05/01/depersonalize-localize/)
 * Cris - [Sequential Stories](https://github.com/cvalenzuela/sequential-stories)
