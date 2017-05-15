@@ -32,7 +32,7 @@
 * Yuchi [rhythm generater](http://yuchima.com/Rhythm-Generator)
 * Nanou
 * Yuli - [Word Land Route](https://github.com/yulicai/NOC_Intelligence-Learning/tree/master/word_land_route)
-* Ji Young
+* Ji Young - [Gourmet's Diary](https://www.jiyoungc.com/#/gourmets-diary-1/)
 * Ada - [Fooling the Machine](https://github.com/AdaZhao1211/noc/tree/master/fooling_the_machine)
 * Michael
 * Anne-Michelle - [Case by Case](http://www.a-m-gallero.com/2017/05/02/nature-of-code-final-project/)
