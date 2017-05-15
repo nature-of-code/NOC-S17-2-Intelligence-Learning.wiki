@@ -52,7 +52,7 @@
 * BREAK
 * Daniel[doc](http://www.danielsilber-baker.com/nature-of-code-part-2-final/) [the thing](http://danielsilber-baker.com/neuralYMTK/)
 * Yun [On the Pulse of Morning](https://github.com/NYUNN/Look_At_Me)
-* Stanlyn
+* Stanlyn [pixel sorting](http://www.lintanxi.com/2017/05/13/nature-of-code-final/)
 * Wangshu [GA Chords](http://www.sunwangshu.com/projects/spring-2017/noc/gachords/) / [Documentation](http://www.sunwangshu.com/spring-2017/noc/ga-chords/)
 * Richard [Blog](http://www.richardlaphamblog.com/2017/05/02/kiethrnn/)
 * Koji [Experiment of Magenta MJ never dies(?)](https://github.com/sleepy-maker/The-Nature-of-Code/tree/master/final_assignment)
