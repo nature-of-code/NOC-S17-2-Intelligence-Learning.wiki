@@ -41,7 +41,7 @@ Please link to documentation of your presentation below.
   * JiYoung, Xinyao
   * Shelley, Yuli
 * Wednesday
-  * FY 
+  * FY [Waifu2X](https://docs.google.com/presentation/d/19ObFg-aqUMWcQIee3FzuCt2xBySIgpO8nRJcr1WTSB4/edit?usp=sharing)
   * Stanlyn, Jade [DL](https://docs.google.com/presentation/d/1FezzNbBKpW2lqKAxaDikAz_6XgocmFQww2trouH9isI/edit#slide=id.g1d820ac99d_0_75)
 
 ## Week 6 (April 25/26)
