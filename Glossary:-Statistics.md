@@ -14,7 +14,7 @@ The _mean_ is just another name for average value. So the _sample mean_ is simpl
 Here we have assumed that the sample consists of n data points.
 
 ## Variance
-The _variance_ is a measure or _spread_ in the data. It is found by averaging over the square of the distance from the mean:
+The _variance_ is a measure of _spread_ in the data. It is found by averaging over the square of the distance from the mean:
 
 ![](http://chart.apis.google.com/chart?cht=tx&chl=\textrm{var}(x)=\frac{1}{n-1}\sum_{i=1}^n(x_i-\bar{x})^2)
 
